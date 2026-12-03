@@ -84,7 +84,7 @@ th{
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.12.0, (11:48, 3-12-2026)</small></p>
+<p align="right"><small>Versión 1.12.1, (12:55, 3-12-2026)</small></p>
 
 <hr>
 
@@ -217,11 +217,11 @@ Si el texto no se muestra correctamente, <a href="japones/compatible.html">haga 
 <li><a href="#tabla_de_yapas">Yapas</a></li>
 <li><a href="#repartida_de_puntos">Repartida de puntos</a></li>
 <li><a href="#tabla_de_puntajes">Tablas de puntajes precalculadas</a></li>
+<li><a href="#pao">Regla del "Pao"</a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
 <br>
 <li><a href="#siguiente_ronda">Siguiente ronda, y pozo vacante</a></li>
 <li><a href="#empate">Empate</a></li>
 <li><a href="#penalizaciones">Penalidades y equivocaciones. Ley de descarte</a></li>
-<li><a href="#pao">Regla del "Pao"</a></li>
 <li><a href="#fin_de_partida">¿Cuándo se termina la partida?</a></li>
 <br>&mdash; Anexo &mdash;
 <li><a href="#reglas_de_la_casa">Variantes: Reglas de la casa</a></li>
@@ -233,7 +233,7 @@ Si el texto no se muestra correctamente, <a href="japones/compatible.html">haga 
 <li><a href="#tibet"><b>Mahjong fácil para principiantes (Método Tíbet)</b></a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
 <br>
 <li><a href="#preguntas_frecuentes">Preguntas frecuentes</a></li>
-<li><a href="#ejemplos_de_manos">Anexo: Ejemplos de manos</a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
+<li><a href="#ejemplos_de_manos">Anexo: Ejemplos de manos</a></li>
 <li><a href="#anexo">Anexo: Notas y cambios del Mahjong Riichi</a></li>
 </ol>
 
@@ -2922,6 +2922,39 @@ y
 <p>Nota: si el cálculo de puntuación es muy tedioso y complicado y no se está interesado en aprender la forma tradicional de calcular los puntos, el autor sugiere usar una <a href="#puntuacion_simplificada">variante con puntuación simplificada</a>.</p>
 
 
+<div class="noseparar"><hr>
+<h2 id="pao">Regla del "Pao" <span class="jp">(Sekinin Barai)</span></h2>
+
+<p>Las manos de "Tres caballos", "Cuatro reyes", y "Todo Cuartetos" son particulares en el hecho de que no sólo otorgan tantos máximos, sino que además <b>se pueden confirmar antes de que termine la ronda</b> si se bajan todos los juegos requeridos en mesa (las tres piernas de caballos, las cuatro piernas de reyes, o los cuatro cuartetos, respectivamente) y el resto de la mano no afectará al puntaje.</p>
+
+<p>Por lo tanto hay un <i>castigo especial</i> para aquel jugador que descarte aquella carta que permita que otro jugador cante "Pierna" (¡o Cuarteto!) y baje <u><b>el último juego necesario</b></u> para dejar en evidencia los "Tres caballos", los "Cuatro reyes", o los cuatro cuartetos. Este jugador que hizo el descarte efectivamente <b>confirmó</b> la mano, y ahora se dice que entró en <i>Pao</i>, o sea que se encuentra afectado por la regla del "Pao".</p>
+
+<ul><li>Si el jugador con la mano confirmada gana <b>robando del pozo</b>: en vez de que paguen todos los otros jugadores, será <b>únicamente el jugador en <i>Pao</i></b> el que le pague al ganador, <b>como si el ganador hubiera ganado por un descarte hecho por este</b>.</li>
+<br>
+<li>Si el jugador con la mano confirmada gana <b>robando de un descarte de otro jugador distinto</b>: el jugador perdedor y el jugador en <i>Pao</i> deberán dividirse los gastos a la mitad para pagarle al ganador (El pozo vacante lo pagará el jugador en <i>Pao</i>).</li></ul>
+
+<p>Esta regla es para garantizar que el jugador que le haya "servido en bandeja" una victoria de tantos máximos a otro jugador sea quien le pague al ganador, a pesar de que finalmente gane robando del pozo, o del descarte de otro jugador distinto.</p>
+
+<p>Eso si, si <i>otro jugador gana la ronda, o si la ronda termina en empate</i>, entonces nada de esto cuenta.</p>
+
+<p>Nota: En el caso de "Todo Cuartetos" esto sólo contará si el <b>cuarto</b> cuarteto se consigue robando de un descarte (cuarteto abierto). Los tres cuartetos anteriores no afectan en nada.</p>
+<hr>
+<p><b>Un ejemplo:</b> Un jugador tiene en mesa dos piernas de caballos, y tiene en su mano un par de caballos de espadas...</p>
+
+<p align="center"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
+
+<p>Y otro jugador descarta un <img src="tiles/11e.png"> caballo de espadas. Entonces el primer jugador canta "¡Pierna!" y baja la pierna de caballos de espada.</p>
+
+<p align="center"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11e.png"><img src="tiles/11e.png" style="transform:rotate(90deg);"><img src="tiles/11e.png">&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
+
+<p>Este jugador ya tiene tres piernas de caballos, así que su mano ya cuenta como "Tres caballos". Sólo le queda <b>completar la mano y ganar</b>, pero la mano ya vale los tantos máximos. Decimos que el jugador que descartó el caballo de espadas entró en <i>Pao</i>. O sea que si el jugador con las tres piernas de caballos acaba ganando la ronda, el <i>Pao</i> deberá pagar el total (o la mitad) de los puntos, ¡por haber sido el responsable principal de hacer que este tenga una mano con tantos máximos!</p>
+
+<p>Si gana robando del pozo, el <i>Pao</i> pagará el total como si hubiera ganado por robar de su descarte. Y si gana robando de un descarte de otro jugador distinto, este jugador distinto y el <i>Pao</i> se dividen el pago a la mitad.</p>
+
+
+</div>
 
 <hr>
 
@@ -3250,37 +3283,6 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 <p>En el idioma japonés estas situaciones se conocen con el nombre de <span class="jp">furiten</span> temporal y <span class="jp">furiten</span> permanente, respectivamente.</p>
 
 <p>La ley de descarte (y la ley de alpiste) son muy importantes porque permiten determinar que cartas se pueden descartar sin problema cuando un jugador canta envido, ya que no puede cantar Mahjong con ninguna carta que se encuentre en su zona de descare propia. Y además, cualquier carta que otro jugador descarte a partir del momento en que ese jugador cantó envido, esas también se pueden descartar sin temor. Porque si el jugador que cantó envido podía cantar Mahjong sobre alguno de esos descartes, <i>lo habría hecho</i>, o quedaría bloqueado permanentemente por la ley de alpiste, y su única alternativa entonces sería ganar robando del pozo.</p>
-</div><div class="noseparar"><hr>
-<h2 id="pao">Regla del "Pao" <span class="jp">(Sekinin Barai)</span></h2>
-
-<p>Las manos de "Tres caballos", "Cuatro reyes", y "Todo Cuartetos" son particulares en el hecho de que no sólo otorgan tantos máximos, sino que además <b>se pueden confirmar antes de que termine la ronda</b> si se bajan todos los juegos requeridos en mesa (las tres piernas de caballos, las cuatro piernas de reyes, o los cuatro cuartetos, respectivamente) y el resto de la mano no afectará al puntaje.</p>
-
-<p>Por lo tanto hay un <i>castigo especial</i> para aquel jugador que descarte aquella carta que permita que otro jugador cante "Pierna" (¡o Cuarteto!) y baje <u><b>el último juego necesario</b></u> para dejar en evidencia los "Tres caballos", los "Cuatro reyes", o los cuatro cuartetos. Este jugador que hizo el descarte efectivamente <b>confirmó</b> la mano, y ahora se dice que entró en <i>Pao</i>, o sea que se encuentra afectado por la regla del "Pao".</p>
-
-<ul><li>Si el jugador con la mano confirmada gana <b>robando del pozo</b>: en vez de que paguen todos los otros jugadores, será <b>únicamente el jugador en <i>Pao</i></b> el que le pague al ganador, <b>como si el ganador hubiera ganado por un descarte hecho por este</b>.</li>
-<br>
-<li>Si el jugador con la mano confirmada gana <b>robando de un descarte de otro jugador distinto</b>: el jugador perdedor y el jugador en <i>Pao</i> deberán dividirse los gastos a la mitad para pagarle al ganador (El pozo vacante lo pagará el jugador en <i>Pao</i>).</li></ul>
-
-<p>Esta regla es para garantizar que el jugador que le haya "servido en bandeja" una victoria de tantos máximos a otro jugador sea quien le pague al ganador, a pesar de que finalmente gane robando del pozo, o del descarte de otro jugador distinto.</p>
-
-<p>Eso si, si <i>otro jugador gana la ronda, o si la ronda termina en empate</i>, entonces nada de esto cuenta.</p>
-
-<p><i>Nota:</i> En el caso de "Todo Cuartetos" esto sólo contará si el <b>cuarto</b> cuarteto se consigue robando de un descarte (cuarteto abierto). Los tres anteriores no afectan en nada.</p>
-<hr>
-<p><b>Un ejemplo:</b> Un jugador tiene en mesa dos piernas de caballos, y tiene en su mano un par de caballos de espadas...</p>
-
-<p align="center"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
-
-<p>Y otro jugador descarta un <img src="tiles/11e.png"> caballo de espadas. Entonces el primer jugador canta "¡Pierna!" y baja la pierna de caballos de espada.</p>
-
-<p align="center"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
-&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11e.png"><img src="tiles/11e.png" style="transform:rotate(90deg);"><img src="tiles/11e.png">&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
-
-<p>Este jugador ya tiene tres piernas de caballos, así que su mano ya cuenta como "Tres caballos". Sólo le queda <b>completar la mano y ganar</b>, pero la mano ya vale los tantos máximos. Decimos que el jugador que descartó el caballo de espadas entró en <i>Pao</i>. O sea que si el jugador con las tres piernas de caballos acaba ganando la ronda, el <i>Pao</i> deberá pagar el total (o la mitad) de los puntos, ¡por haber sido el responsable principal de hacer que este tenga una mano con tantos máximos!</p>
-
-<p>Si gana robando del pozo, el <i>Pao</i> pagará el total como si hubiera ganado por robar de su descarte. Y si gana robando de un descarte de otro jugador distinto, este jugador distinto y el <i>Pao</i> se dividen el pago a la mitad.</p>
-
 </div>
 <hr>
 <div class="noseparar">
@@ -4911,6 +4913,7 @@ function ocultar_cambios()
 <div class="no-imprimir">
 <p style="font-size:7pt;">Lista de cambios:
 <ul style="font-size:7pt;">
+<li>(v1.12.1) Muevo sección de regla del Pao a la sección de puntajes (originalmente estaba junto a la ley de descarte).</li>
 <li>(v1.12.0) Agrego regla del <i>Pao</i> (Sekinin Barai). Si un jugador completa el yakuman de otro, entonces ese jugador entra en <i>Pao</i>. O sea que si el del yakuman gana robando del pozo, entonces el <i>Pao</i> paga como si hubiera perdido por su descarte; y si gana robando de un descarte de otro, entonces en vez de pagar el total el perdedor, se dividen mitad y mitad el gasto. El <i>Pao</i> paga el total del pozo vacante.</li>
 <li>Aclaración: Si sale un 1 de espadas en el indicador de bonus en la variante de 3 jugadores, la carta bonificada será el 9 de espadas.</li>
 <li>Aclaración "Kuikae" en la sección de cantos: No está permitido descartar una carta <u>idéntica</u> a la usada para robar un juego. Y tampoco se puede cantar "Escalera" y luego descartar <i>la otra punta de la escalera</i>.</li>
