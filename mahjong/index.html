@@ -84,7 +84,7 @@ th{
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.11.0, (01:57, 23-11-2026)</small></p>
+<p align="right"><small>Versión 1.12.0, (11:48, 3-12-2026)</small></p>
 
 <hr>
 
@@ -220,7 +220,8 @@ Si el texto no se muestra correctamente, <a href="japones/compatible.html">haga 
 <br>
 <li><a href="#siguiente_ronda">Siguiente ronda, y pozo vacante</a></li>
 <li><a href="#empate">Empate</a></li>
-<li><a href="#penalizaciones">Penalizaciones y equivocaciones. Ley de descarte</a></li>
+<li><a href="#penalizaciones">Penalidades y equivocaciones. Ley de descarte</a></li>
+<li><a href="#pao">Regla del "Pao"</a></li>
 <li><a href="#fin_de_partida">¿Cuándo se termina la partida?</a></li>
 <br>&mdash; Anexo &mdash;
 <li><a href="#reglas_de_la_casa">Variantes: Reglas de la casa</a></li>
@@ -584,6 +585,7 @@ sencillamente <b>dos cartas iguales,</b> de cualquier tipo.<br><img src="tiles/5
 <p><strong>&iexcl;Escalera! </strong><span class="jp">(chii)</span> &ndash; Se puede cantar solo cuando el jugador de la izquierda se descartó una carta que sirve para completar una escalera en mano. Por ejemplo, si tiró el 3 de basto y yo tengo 4 y 5 de basto en mi mano, o si tiró el 8 de espadas y yo tengo 7 y 9 de espadas en mi mano.</p>
 <p><img src="tiles/3b.png"><img src="tiles/4b.png"><img src="tiles/5b.png"></p>
 <p>En ese momento, se toma la carta descartada y se baja en mesa la escalera completada. Como se bajó un juego con un descarte ajeno, la mano completa pasa a ser una &ldquo;mano abierta&rdquo;. Ahora es su turno y tiene que descartarse una carta sin alzar del pozo, para volver a tener 13 cartas.</p>
+
 </div><div class="noseparar">
 <p>La carta robada debe colocarse de forma horizontal, para que sepa que esa carta correspondía al descarte del jugador de la izquierda. Las cartas robadas para bajar escaleras provienen <u>siempre</u> del jugador de la izquierda.</p>
 <table width="100%"><tr>
@@ -598,6 +600,8 @@ sencillamente <b>dos cartas iguales,</b> de cualquier tipo.<br><img src="tiles/5
 </tr></table>
 
 <p>Los juegos bajados se bajan <a href="#contra_el_borde_de_la_mesa">contra el borde de la mesa, para que no se confundan con el descarte</a>.</p>
+
+<p>Cabe aclarar que no está permitido descartarse una carta <u>idéntica</u> a la carta robada de un descarte. Y tampoco puede descartarse <i>la otra punta de la escalera</i>, por ejemplo si tengo 1-2-3 en mano, y el jugador de la izquierda tira el 4 y canto "¡Escalera!" el 1 no puede ser descartado en este mismo turno.</p>
 </div><div class="noseparar">
 <p><strong>&iexcl;Pierna!</strong> <span class="jp">(pon)</span> &ndash; Igual que con la escalera, pero para cuando el descarte sirve para completar una pierna en mano (tres cartas idénticas, es decir, mismo palo y número), y además <u>se puede cantar en cualquier momento, y con el descarte de cualquier jugador</u> (La escalera solo se puede cantar con el descarte del jugador de la izquierda). Por ejemplo, si el jugador en frente de mí tiró un 5 de oro, y yo tengo otros dos 5 de oros en mi mano, o si tiró un caballo de espadas, y yo tengo otros dos caballos de espadas en mi mano.</p>
 <p><img src="tiles/5o.png"><img src="tiles/5o.png"><img src="tiles/5o.png"></p>
@@ -1267,22 +1271,14 @@ habiendo bajado juegos.</p>
 <p>Hacer cualquiera de estas manos inmediatamente otorga al
 jugador la <b>puntuación máxima</b> de la mano.</p>
 
+<p>Recordar que en todos los casos los cuartetos también cuentan como piernas.</p>
 
 <p><b>Bendición</b> <span class="jp">(Tenhou/Chiihou)</span>&#8211; Ganar con la primera carta robada del pozo, o en caso de ser mano, en el primer turno, sin descartar ninguna carta. Este tanto no vale si alguien en esta ronda cantó Escalera, Pierna o Cuarteto.</p>
 
 
-</div><div class="noseparar"><p><b>Todas piernas en mano </b><span class="jp">(Suuankou)</span> &#8211; Cuatro piernas ocultas en mano (o cuartetos cerrados),
-todas con cartas propias.</p>
-
+</div><div class="noseparar"><p><b>Todas piernas en mano </b><span class="jp">(Suuankou)</span> &#8211; Mano compuesta exclusivamente por piernas en mano, todo con cartas propias. Los cuartetos cerrados también cuentan como piernas en mano.</p>
 
 <p><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"></p>
-
-</div><div class="noseparar">
-<p><b>Todo cuartetos</b> <span class="jp">(Suukantsu)</span> &#8211; Cuatro cuartetos en mesa, ya sean
-robados de descarte o bajados de la mano.<br><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b.png">
-<img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><br>
-<img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/8o.png">
-<img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"></p>
 
 </div><div class="noseparar">
 <p><b>Tres caballos</b> <span class="jp">(Daisangen)</span> &#8211; Tres piernas de caballos.</p>
@@ -1303,6 +1299,15 @@ de reyes.</p>
 
 <p><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img src="tiles/12e.png"><img src="tiles/12e.png"><img src="tiles/12e.png"><img src="tiles/12b.png"><img src="tiles/12b.png"><img src="tiles/12b.png"></p></div>
 
+
+</div><div class="noseparar">
+<p><b>Todo cuartetos</b> <span class="jp">(Suukantsu)</span> &#8211; Cuatro cuartetos, ya sean Abiertos, Cerrados, o Agregados.</p>
+
+<p><img src="tiles/8e.png"><img src="tiles/8e.png"><img src="tiles/8e.png"><img src="tiles/8e.png"  style="transform: rotate(90deg);"> &nbsp;&nbsp;&nbsp;&nbsp;
+<img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b_apilados.png"> <br>
+<img src="tiles/c.png"><img src="tiles/1o.png"><img src="tiles/1o.png"><img src="tiles/c.png"> &nbsp;
+<img src="tiles/8o.png"><img src="tiles/8o.png"  style="transform: rotate(90deg);"><img src="tiles/8o.png"><img src="tiles/8o.png">
+</p>
 
 <div class="noseparar"><p id="trece_huerfanos"><b><i>Trece huérfanos </i></b><span class="jp">(Kokushi Musou)</span> &#8211; Mano especial formada por un
 uno y un nueve de cada uno de los tres palos, más los cuatro reyes distintos, y
@@ -3109,7 +3114,7 @@ o nadie mostró la mano, entonces no se reparte nada.</p>
  <!--Esta regla puede omitirse si se quiere hacer bien mierda al pobre loco que no ganó porque tiene que pagar 47.200.000 puntos y el juego se acaba inmediatamente -->
 </div>
 <hr><div class="noseparar">
-<h2 id="penalizaciones"><span>Penalidades y equivocaciones</span></h2>
+<h1 id="penalizaciones"><span>Penalidades y equivocaciones</span></h1>
 
 <p>Si un jugador canta <b>Mahjong</b>, pero su mano <b>no es
 válida</b>, o tiene <b>0 tantos</b>, la ronda actual se anula y el jugador es penalizado <span class="jp">(Chombo)</span>.
@@ -3245,10 +3250,41 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 <p>En el idioma japonés estas situaciones se conocen con el nombre de <span class="jp">furiten</span> temporal y <span class="jp">furiten</span> permanente, respectivamente.</p>
 
 <p>La ley de descarte (y la ley de alpiste) son muy importantes porque permiten determinar que cartas se pueden descartar sin problema cuando un jugador canta envido, ya que no puede cantar Mahjong con ninguna carta que se encuentre en su zona de descare propia. Y además, cualquier carta que otro jugador descarte a partir del momento en que ese jugador cantó envido, esas también se pueden descartar sin temor. Porque si el jugador que cantó envido podía cantar Mahjong sobre alguno de esos descartes, <i>lo habría hecho</i>, o quedaría bloqueado permanentemente por la ley de alpiste, y su única alternativa entonces sería ganar robando del pozo.</p>
+</div><div class="noseparar"><hr>
+<h2 id="pao">Regla del "Pao" <span class="jp">(Sekinin Barai)</span></h2>
+
+<p>Las manos de "Tres caballos", "Cuatro reyes", y "Todo Cuartetos" son particulares en el hecho de que no sólo otorgan tantos máximos, sino que además <b>se pueden confirmar antes de que termine la ronda</b> si se bajan todos los juegos requeridos en mesa (las tres piernas de caballos, las cuatro piernas de reyes, o los cuatro cuartetos, respectivamente) y el resto de la mano no afectará al puntaje.</p>
+
+<p>Por lo tanto hay un <i>castigo especial</i> para aquel jugador que descarte aquella carta que permita que otro jugador cante "Pierna" (¡o Cuarteto!) y baje <u><b>el último juego necesario</b></u> para dejar en evidencia los "Tres caballos", los "Cuatro reyes", o los cuatro cuartetos. Este jugador que hizo el descarte efectivamente <b>confirmó</b> la mano, y ahora se dice que entró en <i>Pao</i>, o sea que se encuentra afectado por la regla del "Pao".</p>
+
+<ul><li>Si el jugador con la mano confirmada gana <b>robando del pozo</b>: en vez de que paguen todos los otros jugadores, será <b>únicamente el jugador en <i>Pao</i></b> el que le pague al ganador, <b>como si el ganador hubiera ganado por un descarte hecho por este</b>.</li>
+<br>
+<li>Si el jugador con la mano confirmada gana <b>robando de un descarte de otro jugador distinto</b>: el jugador perdedor y el jugador en <i>Pao</i> deberán dividirse los gastos a la mitad para pagarle al ganador (El pozo vacante lo pagará el jugador en <i>Pao</i>).</li></ul>
+
+<p>Esta regla es para garantizar que el jugador que le haya "servido en bandeja" una victoria de tantos máximos a otro jugador sea quien le pague al ganador, a pesar de que finalmente gane robando del pozo, o del descarte de otro jugador distinto.</p>
+
+<p>Eso si, si <i>otro jugador gana la ronda, o si la ronda termina en empate</i>, entonces nada de esto cuenta.</p>
+
+<p><i>Nota:</i> En el caso de "Todo Cuartetos" esto sólo contará si el <b>cuarto</b> cuarteto se consigue robando de un descarte (cuarteto abierto). Los tres anteriores no afectan en nada.</p>
+<hr>
+<p><b>Un ejemplo:</b> Un jugador tiene en mesa dos piernas de caballos, y tiene en su mano un par de caballos de espadas...</p>
+
+<p align="center"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
+
+<p>Y otro jugador descarta un <img src="tiles/11e.png"> caballo de espadas. Entonces el primer jugador canta "¡Pierna!" y baja la pierna de caballos de espada.</p>
+
+<p align="center"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11e.png"><img src="tiles/11e.png" style="transform:rotate(90deg);"><img src="tiles/11e.png">&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
+
+<p>Este jugador ya tiene tres piernas de caballos, así que su mano ya cuenta como "Tres caballos". Sólo le queda <b>completar la mano y ganar</b>, pero la mano ya vale los tantos máximos. Decimos que el jugador que descartó el caballo de espadas entró en <i>Pao</i>. O sea que si el jugador con las tres piernas de caballos acaba ganando la ronda, el <i>Pao</i> deberá pagar el total (o la mitad) de los puntos, ¡por haber sido el responsable principal de hacer que este tenga una mano con tantos máximos!</p>
+
+<p>Si gana robando del pozo, el <i>Pao</i> pagará el total como si hubiera ganado por robar de su descarte. Y si gana robando de un descarte de otro jugador distinto, este jugador distinto y el <i>Pao</i> se dividen el pago a la mitad.</p>
+
 </div>
 <hr>
 <div class="noseparar">
-<h2 id="fin_de_partida">¿Cuándo se termina la partida?</h2>
+<h1 id="fin_de_partida">¿Cuándo se termina la partida?</h1>
 
 <p>La partida de Mahjong termina cuando ocurre una de las siguientes cosas:</p>
 <ul><li>Un jugador cae en bancarrota. O sea llega a tener puntos negativos.</li>
@@ -3636,7 +3672,7 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 </tbody></table></p>
 </div><div class="noseparar">
 <h3>3 jugadores, con mazo reducido <span class="jp">(Sanma)</span></h3>
-<p>Para cambiar la dinámica de una partida de 3 jugadores se pueden quitar del mazo todas las cartas de espadas numeradas del 2 al 8. Y se prohíbe bajar escaleras.</p>
+<p>Para cambiar la dinámica de una partida de 3 jugadores se pueden quitar del mazo todas las cartas de espadas numeradas del 2 al 8. Y se prohíbe bajar escaleras. Como no hay 2 de espadas, si sale un 1 de espadas en el indicador de bonus, la carta bonificada será el 9 de espadas.</p>
 <p align="center"><img src="tiles/12b.png"><img src="tiles/12b.png"><img src="tiles/12b.png"></p>
 <p>Como regla adicional, las piernas de Rey de bastos valen siempre 1 tanto, como si fueran caballos.</p>
 
@@ -3889,6 +3925,13 @@ Una escalera y un par.</td>
 
 </div><div class="noseparar">
 
+<p><b>P: ¿Por qué está prohibido descartar la otra punta de una escalera luego de cantar "Escalera"?</b>
+<br>R: Es, en parte, para evitar el "estancamiento" producido por robar descartes solo para mejorar un juego que ya está completo en mano. Un ejemplo común es si se está buscando tener "Todo intermedias" y se tiene en mano 1-2-3 y alguien descarta un 4. Un jugador inexperto cantaría "Escalera", bajaría 2-3-4 en mesa, y pretendería luego descartar el 1, pero esto no está permitido. Tendrá que esperar hasta su siguiente turno para poder descartar el 1.</p>
+
+<p>Una situación similar ocurre con los cincos rojos, si alguien tiene en su mano una escalera completa 4-5-6 y alguien descarta un 5 rojo, un jugador podría pensar que puede cantar escalera, bajar 4-5-6, y descartarse el 5 que no es rojo. Esto tampoco está permitido porque el 5 rojo y el 5 normal se consideran cartas idénticas, entonces tendrá que esperar hasta su siguiente turno para deshacerse del 5 normal.</p>
+
+</div><div class="noseparar">
+
 <p><b>P: ¿Qué pasa si un jugador canta Escalera pero otro jugador canta Pierna o Cuarteto?</b>
 <br>R: El canto de escalera queda invalidado y sólo cuenta el de Pierna o el de Cuarteto.</p>
 
@@ -4002,6 +4045,22 @@ Una escalera y un par.</td>
 
 <p><b>P: La ley de descarte es difícil de entender ¿Se puede jugar sin esa regla?</b>
 <br>R: Hay que recordar que esta regla está presente en el Mahjong Riichi original, y que el objetivo de este reglamento es hacer que las reglas sean lo más parecidas posible a eso, para facilitar la transición. Además, la razón de ser de esta regla es poder saber que cartas son seguras para descartar cuando otro jugador canta envido. Una forma simple de entender esto es entender cuáles cartas completan la mano actual, mas allá de que otorguen 1 tanto o no. Si alguna de esas cartas se encuentra en la zona de descarte propia, entonces no se puede cantar Mahjong sobre un descarte. Si <u>ninguno</u> de los jugadores entiende esa regla, se puede jugar sin esa regla, pero sería una variante distinta y las estrategias cambiarían mucho.</p>
+
+</div><div class="noseparar">
+
+<p><b>P: ¿Estoy afectado por la regla del <i>Pao</i> si un jugador canta cuarteto? No era necesario para el si su pierna ya contaba para el tanto máximo...</b>
+<br>R: <b>Sí</b>. Si bajó el juego en mesa entonces el jugador que descartó la carta entra en <i>Pao</i>, porque si bien esto no afecta la cantidad de puntos que gane (si gana), sí afecta <u>quien</u> será el que lo pague.</p>
+
+<p>Uno <i>podría</i> suponer, por ejemplo, que la regla del <i>Pao</i> no cuenta si la mano <i>ya cumplía con los requisitos de ser</i> "Tres caballos". Es decir, si tenía ya los otros dos juegos en mesa y el tercer juego era una pierna de caballos de oros oculta en mano, pero decidió robar un descarte para bajarlo como un cuarteto.</p>
+
+<p>La realidad es que las reglas determinan que si los "Tres caballos" quedan completamente <b>expuestos</b> en mesa (las tres piernas y/o cuartetos de caballos), entonces el jugador que hizo el último descarte de ese cuarteto queda afectado por la regla del <i>Pao</i>. No importa si la mano ya contaba como "Tres Caballos" o no. Lo que importa es que los "Tres caballos" fueron confirmados, antes de que termine la ronda. Lo mismo ocurre con "Cuatro Reyes" y "Cuatro Cuartetos".</p>
+
+<p>Cabe aclarar una vez mas, que la regla del <i>Pao</i> sólo corre para el último juego bajado en mesa que confirme el tanto. Si el último juego bajado que lo confirma es un <u>cuarteto cerrado</u>, entonces no cuenta.</p>
+
+</div><div class="noseparar">
+
+<p><b>P: ¿Puede haber más de un jugador en <i>Pao</i> en una ronda?</b>
+<br>R: <b>Sí</b>, aunque es muy poco común. Puede pasar, por ejemplo, que un jugador le entregue el último caballo a otro jugador para completar sus "Tres Caballos" en mesa, y que a su vez, durante la misma ronda, otro jugador le entregue el último rey a otro jugador para completar sus "Cuatro Reyes" en mesa. En este caso el jugador que le haya entregado cada carta sera el <i>Pao</i> respectivo de cada uno de estos potenciales ganadores de la ronda y, dependiendo de quien gane, el <i>Pao</i> correspondiente será quien deba pagar el total o la mitad del costo, según si gana robando del pozo, o de un descarte de otro jugador.</p>
 
 </div><div class="noseparar">
 
@@ -4669,8 +4728,10 @@ pintas (el borde de las cartas) se usa el orden oro, copa, espada, y basto.</p>
 <li>Se usan las reglas de <span class="jp">Ari-ari</span>, o sea <span class="jp">Kuitan</span>, <span class="jp">Atozuke</span>, <span class="jp">Kuikae</span> y <span class="jp">Tobi:</span></li>
 <li><span class="jp">Kuitan:</span> Sí. Tanyao abierto. O sea que Todo intermedias (Tanyao) también vale 1 tanto si la mano es abierta.</li>
 <li><span class="jp">Atozuke:</span> Sí. La mano se puede considerar lista aún si necesita la última carta para llegar a tener 1 tanto (Por ejemplo si está esperando para completar una pierna de caballos, y no tiene ningún otro tanto). Es decir, que se puede cantar Mahjong si sólo la última carta es la que otorga 1 tanto.</li>
-<li><span class="jp">Kuikae:</span> Swap-calling prohibido. No se puede descartar una carta idéntica a la robada para bajar un juego.</li>
+<li><span class="jp">Kuikae:</span> No se puede descartar una carta idéntica a la robada para bajar un juego, ni tampoco la otra punta de una escalera completa si se canta "Escalera".</li>
 <li><span class="jp">Tobi:</span> La partida finaliza si algún jugador cae en bancarrota (Puntaje por debajo de los 0 puntos).</li>
+<br>
+<li><span class="jp">Sekinin Barai:</span> Si un jugador confirma el Daisangen o Daisuushii de otro jugador, deberá pagarle el total si gana por Tsumo, o la mitad si gana por Ron sobre un jugador distinto.</li>
 <br>
 <li><span class="jp">Mochiten:</span> Los jugadores comienzan con 25000 puntos.</li>
 <li><span class="jp">Oka/Uma:</span> No se calculan puntos "Oka" ni "Uma". O sea que no hay "apuesta inicial" y los puntos finales son los que quedan.</li>
@@ -4816,6 +4877,10 @@ explicar.</p>
     <td>Ley de descarte<br>o Ley de alpiste</td>
   </tr>
   <tr>
+    <td>Sekinin Barai<br>Pao</td>
+    <td>Regla del "Pao"</td>
+  </tr>
+  <tr>
     <td>Tenpai</td>
     <td>Mano lista</td>
   </tr>
@@ -4846,6 +4911,10 @@ function ocultar_cambios()
 <div class="no-imprimir">
 <p style="font-size:7pt;">Lista de cambios:
 <ul style="font-size:7pt;">
+<li>(v1.12.0) Agrego regla del <i>Pao</i> (Sekinin Barai). Si un jugador completa el yakuman de otro, entonces ese jugador entra en <i>Pao</i>. O sea que si el del yakuman gana robando del pozo, entonces el <i>Pao</i> paga como si hubiera perdido por su descarte; y si gana robando de un descarte de otro, entonces en vez de pagar el total el perdedor, se dividen mitad y mitad el gasto. El <i>Pao</i> paga el total del pozo vacante.</li>
+<li>Aclaración: Si sale un 1 de espadas en el indicador de bonus en la variante de 3 jugadores, la carta bonificada será el 9 de espadas.</li>
+<li>Aclaración "Kuikae" en la sección de cantos: No está permitido descartar una carta <u>idéntica</u> a la usada para robar un juego. Y tampoco se puede cantar "Escalera" y luego descartar <i>la otra punta de la escalera</i>.</li>
+<li>Agregadas preguntas frecuentes relacionadas con todo esto.</li>
 <li>(v1.11.0) Agrego sección de reglas de la casa, para aclarar que algunas personas pueden cambiar algunas reglas según lo consideren más práctico.</li>
 <li>Agregada sección de "Apuestas iniciales (Oka y Uma)" al anexo. No es necesario para jugar pero explica el sistema de puntos y apuestas.</li>
 <li>Agregadas más imágenes a la sección de Tenbou (Palitos).</li>
