@@ -84,7 +84,7 @@ th{
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.12.1, (12:55, 3-12-2026)</small></p>
+<p align="right"><small>Versión 1.12.2, (19:02, 3-12-2026)</small></p>
 
 <hr>
 
@@ -147,7 +147,7 @@ function cambiar_a(n)
 		<td align="center">	
 			<p hidden id="cambiar_a_japonesas"><a href="#en_japones" onclick="cambiar_a(1);">Cambiar a fichas de Mahjong &rarr;</a>.</p>
 			<p hidden id="cambiar_a_espanolas"><a href="#en_espanol" onclick="cambiar_a(0);">Cambiar a cartas Españolas &rarr;</a>.</p>
-			<p><a href="..">Cambiar a cartas Españolas &rarr;</a>.</p>
+			<p ><a href="..">Cambiar a cartas Españolas &rarr;</a>.</p>
 			<!--
 			<p id="cambiar_a_japonesas"><a href="japones">Cambiar a fichas de Mahjong &rarr;</a>.</p>
 			<p hidden id="cambiar_a_espanolas"><a href="..">Cambiar a cartas Españolas &rarr;</a>.</p>
@@ -176,7 +176,7 @@ function cambiar_a(n)
 		</td>
 	</tr>
 </table>
-<p><b>Importante:</b> Este documento fue diseñado para ser leído con las imágenes de cartas españolas. Esta versión muestra las fichas de Mahjong originales a modo de comparación, pero sigue utilizando los nombres españolizados de las cartas. Donde dice Caballos debe leerse Dragones, donde dice Reyes debe leerse vientos, Oros es Círculos, Bastos es Bambúes, Espadas es Caracteres, etcétera. Para ver esta misma página con cartas españolas, <a href="..">haga clic aquí</a>.<br></p>
+<p ><b>Importante:</b> Este documento fue diseñado para ser leído con las imágenes de cartas españolas. Esta versión muestra las fichas de Mahjong originales a modo de comparación, pero sigue utilizando los nombres españolizados de las cartas. Donde dice Caballos debe leerse Dragones, donde dice Reyes debe leerse vientos, Oros es Círculos, Bastos es Bambúes, Espadas es Caracteres, etcétera. Para ver esta misma página con cartas españolas, <a href="..">haga clic aquí</a>.<br></p>
 
 <p hidden id="nota_en_japonesas"><b>Importante:</b> Este documento fue diseñado para ser leído con las imágenes de cartas españolas. Esta versión muestra las fichas de Mahjong originales a modo de comparación, pero sigue utilizando los nombres españolizados de las cartas. Donde dice Caballos debe leerse Dragones, donde dice Reyes debe leerse vientos, Oros es Círculos, Bastos es Bambúes, Espadas es Caracteres, etcétera.<span class="no-imprimir"> Para ver esta misma página con cartas españolas, <a href="#en_espanol" onclick="cambiar_a(0);">haga clic aquí</a>.<br>
 <br>
@@ -217,7 +217,7 @@ Si el texto no se muestra correctamente, <a href="japones/compatible.html">haga 
 <li><a href="#tabla_de_yapas">Yapas</a></li>
 <li><a href="#repartida_de_puntos">Repartida de puntos</a></li>
 <li><a href="#tabla_de_puntajes">Tablas de puntajes precalculadas</a></li>
-<li><a href="#pao">Regla del "Pao"</a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
+<li hidden><a href="#pao">Regla del "Pao"</a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
 <br>
 <li><a href="#siguiente_ronda">Siguiente ronda, y pozo vacante</a></li>
 <li><a href="#empate">Empate</a></li>
@@ -2922,7 +2922,7 @@ y
 <p>Nota: si el cálculo de puntuación es muy tedioso y complicado y no se está interesado en aprender la forma tradicional de calcular los puntos, el autor sugiere usar una <a href="#puntuacion_simplificada">variante con puntuación simplificada</a>.</p>
 
 
-<div class="noseparar"><hr>
+<div class="noseparar" hidden><hr>
 <h2 id="pao">Regla del "Pao" <span class="jp">(Sekinin Barai)</span></h2>
 
 <p>Las manos de "Tres caballos", "Cuatro reyes", y "Todo Cuartetos" son particulares en el hecho de que no sólo otorgan tantos máximos, sino que además <b>se pueden confirmar antes de que termine la ronda</b> si se bajan todos los juegos requeridos en mesa (las tres piernas de caballos, las cuatro piernas de reyes, o los cuatro cuartetos, respectivamente) y el resto de la mano no afectará al puntaje.</p>
