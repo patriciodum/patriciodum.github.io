@@ -84,7 +84,7 @@ th{
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.12.2, (19:02, 3-12-2026)</small></p>
+<p align="right"><small>Versión 1.13.0, (15:01, 4-12-2026)</small></p>
 
 <hr>
 
@@ -166,7 +166,7 @@ function cambiar_a(n)
 				<p><a href="https://riichi.onecomp.one" title="Usa fichas de Mahjong Japonés" target="_blank">Calculadora de Riichi (Mahjong Japonés)</a></p>
 		</td>
 		<td align="center">	
-				<p><a href="diferencias_con_1_4_7.html" class="link_imporante"><b>Resumen de cambios</b><br><small>Versión 1.7.4 a 1.10.14</small></a></p>
+				<p><a href="diferencias_con_1_4_7.html" class="link_imporante"><b>Resumen de cambios</b><br><small>Desde la versión 1.7.4</small></a></p>
 		</td>
 		<td align="center">	
 				<p><a href="https://patriciocomputacion.com/mahjong/EMA_Riichi_Rules_2008_es.pdf" title="Reglas oficiales usadas en Europa" target="_blank">Reglas oficiales de Mahjong Japonés</a></p>
@@ -217,7 +217,7 @@ Si el texto no se muestra correctamente, <a href="japones/compatible.html">haga 
 <li><a href="#tabla_de_yapas">Yapas</a></li>
 <li><a href="#repartida_de_puntos">Repartida de puntos</a></li>
 <li><a href="#tabla_de_puntajes">Tablas de puntajes precalculadas</a></li>
-<li hidden><a href="#pao">Regla del "Pao"</a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
+<li><a href="#sekinin_barai">Regla del "Mahjong Regalado"</a> <b class="no-imprimir" style="color: red">¡Nuevo!</b></li>
 <br>
 <li><a href="#siguiente_ronda">Siguiente ronda, y pozo vacante</a></li>
 <li><a href="#empate">Empate</a></li>
@@ -713,7 +713,8 @@ sencillamente <b>dos cartas iguales,</b> de cualquier tipo.<br><img src="tiles/5
 
 <ul><li>Solamente se puede robar <b>UN</b> descarte por turno, y el único descarte permitido es aquella carta que fue tirada por el jugador que hizo el descarte. Las cartas de turnos anteriores que no fueron robadas, permanecen en la mesa y ya no pueden ser robadas.</li>
 <li>Si se canta Escalera, o Pierna, o Cuarteto, pero alguien canta Mahjong en el mismo turno, el Mahjong tiene prioridad y los demás cantos se ignoran.</li>
-<li>Si se canta Escalera, pero alguien canta Pierna o Cuarteto en el mismo turno, estos tienen prioridad y el canto de Escalera se ignora.</li></ul>
+<li>Si se canta Escalera, pero alguien canta Pierna o Cuarteto en el mismo turno, estos tienen prioridad y el canto de Escalera se ignora.</li>
+<li>No está permitido hacer ningún canto (Excepto Mahjong) si se <u>acaban las cartas del pozo</u>.</li></ul>
 </div>
 <div class="noseparar"><p id="contra_el_borde_de_la_mesa"><b>Los juegos bajados se bajan contra el borde de la mesa, del lado derecho</b>, para que no se confundan con el descarte. Como se puede ver en este diagrama:</p>
 
@@ -806,8 +807,6 @@ En mesa<br>
 <p align="center">No cuenta el tanto de "Escaleras Idénticas", porque la mano es <b>abierta</b> (hay un juego robado en mesa).</p>
 
 </div>
-
-<p hidden>En reglas generales, las manos compuestas por escaleras que otorgan 1 tanto <b>sólo cuentan si la mano es cerrada</b>, o sea cuando no se bajó ningún juego con descartes ajenos. Específicamente las manos de <b>Escaleras Idénticas</b>, <b>Doble Escaleras Idénticas</b>, <b>Cero Yapas (Son todas escaleras)</b>. Esto no afecta las manos más complejas como "<a href="#color_y_negras">Color y negras"</a> que si bien pueden contener escaleras, otorgan tantos por otras razones y no necesariamente por estar formado por escaleras (En este caso, porque la mano entera está compuesta por todas cartas del mismo palo, y caballos y reyes de cualquier palo).</p>
 
 <div class="noseparar">
 <p>Ahora veamos esta otra situación...</p>
@@ -1137,8 +1136,8 @@ Riichi)</span> &#8211; Cantar envido en el primer turno posible. Si alguien hace
 
 
 </div><div class="noseparar"><p><b>Victoria rápida </b><span class="jp">(Ippatsu)</span> &#8211; Ganar habiendo cantado envido <span class="jp">(riichi)</span> antes de volver a
-descartar y sin que nadie haya robado un descarte en el medio. Si alguien roba
-un descarte y baja un juego, este tanto ya no cuenta.</p>
+descartar y sin que nadie haya bajado un juego en el medio. Si alguien roba
+un descarte o baja un juego, este tanto ya no cuenta.</p>
 
 
 </div><div class="noseparar">
@@ -1280,6 +1279,8 @@ jugador la <b>puntuación máxima</b> de la mano.</p>
 
 <p><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"></p>
 
+<p>Nota: Si se gana cantando Mahjong sobre un descarte ajeno, este tanto <u>solo</u> cuenta si es para completar el par. Porque si se usa para completar una pierna, quiere decir que no está formada enteramente por cartas propias, y en su lugar el tanto pasa a ser "Todas piernas".</p>
+
 </div><div class="noseparar">
 <p><b>Tres caballos</b> <span class="jp">(Daisangen)</span> &#8211; Tres piernas de caballos.</p>
 
@@ -1368,8 +1369,8 @@ verdes, mientras que el 1,5,7,9 no lo son. Esta mano <b>puede</b> ser abierta, o
 <h2>Otros tantos especiales (5 tantos)</h2>
 
 
-<p><b>Empate con solo puntas y negras en descarte</b> <span class="jp">(Nagashi mangan)</span>&#8211; Alcanzar el empate (cartas del pozo agotadas) habiendo
-descartado únicamente unos, nueves, caballos, y reyes; y sin que nadie le haya robado ninguno de <i>esos</i> descartes. Esta victoria es especial y requiere que la ronda termine en empate. Se le otorga una victoria de 5 tantos al jugador que logre esto.</p>
+<p><b>Empate sin intermedias</b> <span class="jp">(Nagashi mangan)</span>&#8211; Alcanzar el empate (cartas del pozo agotadas) habiendo
+descartado únicamente puntas y negras; o sea unos, nueves, caballos, y reyes; y sin que nadie le haya robado ninguno de <i>esos</i> descartes. Esta victoria es especial y requiere que la ronda termine en empate. Se le otorga una victoria de 5 tantos al jugador que logre esto.</p>
 
 
 <p><b>Mano servida </b><span class="jp">(Renhou)</span> &#8211; Ganar en el primer turno posible con el descarte de otro jugador. Este tanto no vale si alguien en esta ronda cantó Escalera, Pierna o Cuarteto. Esta mano vale siempre 5 tantos a menos que la mano de por sí sume más de cinco tantos, en cuyo caso se ignoran los cinco tantos de Mano servida y se usan los tantos de la mano en su lugar.</p>
@@ -2922,37 +2923,44 @@ y
 <p>Nota: si el cálculo de puntuación es muy tedioso y complicado y no se está interesado en aprender la forma tradicional de calcular los puntos, el autor sugiere usar una <a href="#puntuacion_simplificada">variante con puntuación simplificada</a>.</p>
 
 
-<div class="noseparar" hidden><hr>
-<h2 id="pao">Regla del "Pao" <span class="jp">(Sekinin Barai)</span></h2>
+<div class="noseparar"><hr>
+<h2 id="sekinin_barai">Regla del "Mahjong Regalado" <span class="jp">(Sekinin Barai)</span></h2>
 
-<p>Las manos de "Tres caballos", "Cuatro reyes", y "Todo Cuartetos" son particulares en el hecho de que no sólo otorgan tantos máximos, sino que además <b>se pueden confirmar antes de que termine la ronda</b> si se bajan todos los juegos requeridos en mesa (las tres piernas de caballos, las cuatro piernas de reyes, o los cuatro cuartetos, respectivamente) y el resto de la mano no afectará al puntaje.</p>
+<p>Las manos "Tres Caballos", "Cuatro Reyes", y "Todo Cuartetos" son especiales en que hay una excepción en quién paga los puntos si todos los juegos requeridos por el tanto están en mesa y el <b>último juego requerido</b> se hizo con el descarte de otro jugador. Es decir, para "Tres caballos" la <u>tercer</u> pierna de caballos, para "Cuatro reyes" la <u>cuarta</u> pierna de reyes, y para "Todo cuartetos" el <u>cuarto</u> cuarteto.</p>
 
-<p>Por lo tanto hay un <i>castigo especial</i> para aquel jugador que descarte aquella carta que permita que otro jugador cante "Pierna" (¡o Cuarteto!) y baje <u><b>el último juego necesario</b></u> para dejar en evidencia los "Tres caballos", los "Cuatro reyes", o los cuatro cuartetos. Este jugador que hizo el descarte efectivamente <b>confirmó</b> la mano, y ahora se dice que entró en <i>Pao</i>, o sea que se encuentra afectado por la regla del "Pao".</p>
+<p>Se dice entonces que este otro jugador le "regaló" el tanto.</p>
 
-<ul><li>Si el jugador con la mano confirmada gana <b>robando del pozo</b>: en vez de que paguen todos los otros jugadores, será <b>únicamente el jugador en <i>Pao</i></b> el que le pague al ganador, <b>como si el ganador hubiera ganado por un descarte hecho por este</b>.</li>
-<br>
-<li>Si el jugador con la mano confirmada gana <b>robando de un descarte de otro jugador distinto</b>: el jugador perdedor y el jugador en <i>Pao</i> deberán dividirse los gastos a la mitad para pagarle al ganador (El pozo vacante lo pagará el jugador en <i>Pao</i>).</li></ul>
+<p>Si este jugador con los juegos expuestos eventualmente gana la ronda, cantando Mahjong <b>robando del pozo</b>, el único que pagará será <b>el jugador que le regaló la mano</b>, o sea que le había entregado la carta para bajar el último juego, y le pagará el <b>total</b> (como si hubiese ganado robando de un descarte de este).</p>
 
-<p>Esta regla es para garantizar que el jugador que le haya "servido en bandeja" una victoria de tantos máximos a otro jugador sea quien le pague al ganador, a pesar de que finalmente gane robando del pozo, o del descarte de otro jugador distinto.</p>
+<p>Si por otra parte este jugador gana cantando Mahjong sobre un descarte de otro jugador distinto, entonces este otro jugador distinto y el jugador que le regaló la mano se dividirán el pago a la mitad cada uno.</p>
 
-<p>Eso si, si <i>otro jugador gana la ronda, o si la ronda termina en empate</i>, entonces nada de esto cuenta.</p>
+<p>Esta regla también se la conoce como <span class="jp">"pao"</span> en el Mahjong Japonés, y existe para que el jugador que cometa el error de <u>confirmar</u> una mano de tantos máximos sea <b>responsable de pagar</b> el total (o la mitad del total), <b>sin importar quién sea el perdedor de la ronda</b>. <span class="jp">O sea que el que rompe, paga ;)</span></p>
 
-<p>Nota: En el caso de "Todo Cuartetos" esto sólo contará si el <b>cuarto</b> cuarteto se consigue robando de un descarte (cuarteto abierto). Los tres cuartetos anteriores no afectan en nada.</p>
+<p>Cabe recordar que esto <i>solo</i> cuenta para las manos de "Tres Caballos", "Cuatro Reyes" y "Todo cuartetos" porque son las únicas manos <u>de tantos máximos</u> que pueden quedar completamente expuestos en mesa <i>antes de que termine la ronda</i>, ya que no es necesario conocer el resto de la mano para saber cuantos puntos vale.</p>
+
+<p>Además, esta regla solo cuenta si el jugador con la mano regalada gana la ronda. Si <i>cualquier otro jugador</i> gana la ronda, se calcula todo normalmente.</p>
+
 <hr>
-<p><b>Un ejemplo:</b> Un jugador tiene en mesa dos piernas de caballos, y tiene en su mano un par de caballos de espadas...</p>
+<p><b>Ejemplo:</b> Supongamos que no soy repartidor en esta ronda. Yo tengo en mesa dos piernas de caballos, y tengo oculto en mi mano un par de caballos de espadas...</p>
 
 <p align="center"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
 
-<p>Y otro jugador descarta un <img src="tiles/11e.png"> caballo de espadas. Entonces el primer jugador canta "¡Pierna!" y baja la pierna de caballos de espada.</p>
+<p>Un jugador descarta un <img src="tiles/11e.png"> caballo de espadas. Entonces yo canto "¡Pierna!" y bajo la pierna de caballos de espada.</p>
 
-<p align="center"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
+<p align="center"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png">
 &nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11e.png"><img src="tiles/11e.png" style="transform:rotate(90deg);"><img src="tiles/11e.png">&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
 
-<p>Este jugador ya tiene tres piernas de caballos, así que su mano ya cuenta como "Tres caballos". Sólo le queda <b>completar la mano y ganar</b>, pero la mano ya vale los tantos máximos. Decimos que el jugador que descartó el caballo de espadas entró en <i>Pao</i>. O sea que si el jugador con las tres piernas de caballos acaba ganando la ronda, el <i>Pao</i> deberá pagar el total (o la mitad) de los puntos, ¡por haber sido el responsable principal de hacer que este tenga una mano con tantos máximos!</p>
+<p>Este otro jugador me acaba de "regalar" el tanto de "Tres Piernas", o sea que ya está <b>confirmado</b> que, si gano esta ronda, mi mano vale los tantos máximos.</p>
 
-<p>Si gana robando del pozo, el <i>Pao</i> pagará el total como si hubiera ganado por robar de su descarte. Y si gana robando de un descarte de otro jugador distinto, este jugador distinto y el <i>Pao</i> se dividen el pago a la mitad.</p>
+<p>Luego pasan algunos turnos, robo del pozo un 4 de oros, y canto "¡Mahjong!" con esta mano:</p>
 
+<p align="center"><img src="tiles/2o.png"><img src="tiles/3o.png"><img src="tiles/5e.png"><img src="tiles/5e.png"> + <img style="outline: 4px solid red; outline-offset: -2px;" src="tiles/4o.png">
+&nbsp;&nbsp;&nbsp;&nbsp;<img src="tiles/11e.png"><img src="tiles/11e.png" style="transform:rotate(90deg);"><img src="tiles/11e.png">&nbsp;&nbsp;<img src="tiles/11b.png"><img src="tiles/11b.png" style="transform:rotate(90deg);"><img src="tiles/11b.png">&nbsp;&nbsp;<img src="tiles/11o.png" style="transform:rotate(90deg);"><img src="tiles/11o.png"><img src="tiles/11o.png"></p>
+
+<p>Gané la ronda robando del pozo, y "Tres Caballos" son tantos máximos. Como no soy el repartidor, esta mano vale 32000 puntos. Pero en vez de pagarme 16000 el repartidor y 8000 los otros dos jugadores, <i>como hubo un jugador que me "regaló" el tanto de "Tres Caballos"</i>, entonces <b>ese jugador deberá ser quien me pague el total de la mano</b>, en este caso 32000 puntos.</p>
+
+<p>Si en lugar de haber ganado robando del pozo, hubiera ganado cantando Mahjong sobre un descarte de otro jugador distinto, entonces en vez de cobrarle 32000 puntos a ese jugador, se cobran 16000 puntos a ese jugador y 16000 puntos al jugador que regaló la mano.</p>
 
 </div>
 
@@ -2980,6 +2988,8 @@ y
 <p> Recordar que el ganador de la ronda no se lleva <i>esas fichas</i>, sino que simplemente están ahí para indicar el extra que deben pagar el o los perdedores de la ronda al ganador.</p>
 </div>
 <p>Si el ganador de la ronda ganó robando de un descarte de otro jugador, este otro jugador deberá pagar el <b>total del pozo vacante</b> (<b>300</b> en este caso). Si no, si el ganador gana robando del pozo, <b>los otros tres jugadores deberán pagar un tercio cada uno</b> (100). Cabe aclarar que estos puntos se contabilizan al final como puntos extras, luego de haber sacado las cuentas de los tantos y yapas de la mano.</p>
+
+<p>En el caso excepcional de tener dividir los gastos a la mitad por la regla del "Mahjong Regalado", los puntos del pozo vacante <u>no se dividen</u>, y los pagará el jugador al que se le cantó "Mahjong".</p>
 
 <p>Si el repartidor gana la ronda, el repartidor <u>sigue siendo repartidor y la ronda se "vuelve a jugar"</u> <span class="jp">(Renchan)</span>, o sea que <b>no se avanza el contador de rondas y no se rotan las sotas</b>.</p>
 
@@ -3069,12 +3079,9 @@ y
 <hr>
 <h1 id="empate">Empate</h1>
 
-<p>Si se acaban las cartas del pozo <span class="jp">(Ryuukyoku)</span>, o si todos los descartes
-tienen al menos 18 cartas (tres filas de seis), la ronda termina en <b>empate</b>,
+<p>Si se acaban las cartas del pozo <span class="jp">(Ryuukyoku)</span>, la ronda termina en <b>empate</b>,
 y pasa a ser repartidor el jugador de la derecha del repartidor actual (Se pasa a la siguiente ronda).
 Además, se agregan 300 puntos al <b>pozo vacante</b>.</p>
-
-<p style="margin-left: 35.4pt;"><b><i>Nota:</i></b> si 18 descartes es muy poco para 2 jugadores, se puede aumentar a 24 descartes (cuatro filas de seis) para alargar un poco más las rondas.</p>
 
 <p>Todos los jugadores que hayan cantado envido <span class="jp">(riichi)</span>,
 deben mostrar la mano para probar que realmente tenían la <b>mano lista</b> (sólo les faltaba una carta para ganar). Además, todos los jugadores que no hayan cantado envido pero también tengan la mano lista deberán mostrar su mano. Los demás no muestran la mano.</p>
@@ -3321,6 +3328,9 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 <li>A propósito de esto, la regla de que la partida termine si la última ronda la gana el repartidor y este es el jugador con más puntos en total a veces no se toma y se considera que la ronda debe repetirse pues la ganó el repartidor. Esto puede hacer que la partida se extienda innecesariamente pero es una regla común en algunos torneos internacionales.</li>
 <br>
 <li>Algunas variantes cambian la validez de algunos tantos especiales. Por ejemplo no considerar "Puntas y negras en descarte" y "Mano servida" como tantos válidos. O hacer que no se pueda cantar Mahjong si la mano no vale un tanto sin la carta final <span class="jp">(Atozuke)</span>.</li>
+<br>
+<li>El tanto de ganar "Con la del cuarteto" a veces se considera también afectada por la regla del "Mahjong Regalado". O sea que si alguien baja un cuarteto abierto (con un descarte de un jugador) y luego la carta robada del pozo muerto sirve para cantar Mahjong, entonces se contabiliza como que ganó por robar del descarte de aquel jugador que posibilitó bajar el cuarteto abierto.</li>
+
 </ul>
 <div class="noseparar">
 
@@ -3631,6 +3641,8 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 	</tr>
 </tbody></table></p>
 
+<p style="margin-left: 35.4pt;"><b><i>Nota:</i></b> Si las rondas se hacen muy largas por la cantidad de cartas en el pozo, se puede considerar un empate si los descartes de ambos jugadores superan las 18 o las 24 cartas (3 o 4 filas completas de descartes) como si se hubieran acabado las cartas del pozo.</p>
+
 <p>Se debe usar la siguiente tabla para calcular los puntos. El repartidor y el no-repartidor usarán los mismos valores.</p>
 <p align="center"><img src="img/puntajes_2j.png"></p>
 </div><div class="noseparar">
@@ -3673,10 +3685,43 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 	</tr>
 </tbody></table></p>
 </div><div class="noseparar">
-<h3>3 jugadores, con mazo reducido <span class="jp">(Sanma)</span></h3>
-<p>Para cambiar la dinámica de una partida de 3 jugadores se pueden quitar del mazo todas las cartas de espadas numeradas del 2 al 8. Y se prohíbe bajar escaleras. Como no hay 2 de espadas, si sale un 1 de espadas en el indicador de bonus, la carta bonificada será el 9 de espadas.</p>
+<h3>3 jugadores, con mazo reducido y "flores" <span class="jp">(Sanma, & Nukidora)</span></h3>
+<p>Para cambiar la dinámica de una partida de 3 jugadores se pueden quitar del mazo todas las cartas de espadas numeradas del 2 al 8. Y <b>se prohíbe cantar "Escalera"</b>.</p>
+
+<p>El 1 y el 9 de espadas se conservan para hacer posible hacer la mano de "Trece Huérfanos" y además sirven para cualquier mano que use puntas. La única mano que no se puede hacer es "Escalera Triple Mixta" porque faltan las espadas del 2 al 8. Y como no hay 2 de espadas, si sale un 1 de espadas en el indicador de bonus, la carta bonificada será el 9 de espadas.</p>
+
+<p>Además, en esta variante el <b>Rey de Bastos</b> es especial, y se considera una "flor" <span class="jp">(Nukidora)</span>.</p>
+
+<p><img src="tiles/8e.png"><img src="tiles/8e.png">
+<img src="tiles/2o.png"><img src="tiles/3o.png">
+<img src="tiles/6o.png"><img src="tiles/7o.png"><img src="tiles/8o.png">
+<img src="tiles/3b.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img style="outline: 2px solid red;"  src="tiles/12b.png"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="tiles/4e.png" style="transform: rotate(90deg);"><img src="tiles/2e.png"><img src="tiles/3e.png"></p>
+
+<p>Si un jugador tiene una "flor" en la mano puede cantar <b>"¡Flor!"</b> y bajar esa carta sola en la mesa como si fuera un juego (no un descarte). Luego de bajar la carta en la mesa debe robar una carta del pozo muerto para reponer la carta faltante de su mano, y continúa siendo su turno. Cada flor en mesa añade <b>un tanto extra</b> al valor de la mano.</p>
+
+<p>Las flores pueden colocarse adelante de los juegos, para que no se confundan con los juegos bajados, ni con los descartes.</p>
+
+<p align="right">&rarr; <img src="tiles/12b.png"><img src="tiles/v.png" style="visibility:hidden"></p>
+<p><img src="tiles/8e.png"><img src="tiles/8e.png">
+<img src="tiles/2o.png"><img src="tiles/3o.png">
+<img src="tiles/6o.png"><img src="tiles/7o.png"><img src="tiles/8o.png">
+<img src="tiles/3b.png"><img src="tiles/12c.png"><img src="tiles/12c.png"> + <img src="tiles/7b.png"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="tiles/4e.png" style="transform: rotate(90deg);"><img src="tiles/2e.png"><img src="tiles/3e.png"></p>
+
+<p>Se pueden bajar cuantas flores se desee durante el mismo turno, pero se deben ir bajando y reponiendo de a una por vez. Cantar flor es casi como bajar un cuarteto cerrado: o sea que no abre la mano, hay que reponer la carta faltante, etc.</p>
+
+<p>Al igual que las cartas bonificadas, las flores <i>no sirven para hacer que una mano de 0 tantos sea una mano válida</i>. La mano de por sí debe valer al menos un tanto, sin contar las flores, para que sea válida.</p>
+
+<p>Algunas consideraciones:</p>
+<ul><li>Si bien las flores bajadas en mesa no cuentan como parte de la mano (Se puede ganar por ejemplo con "Todo intermedias" a pesar de haber bajado flores) si el indicador de bonus es el Rey de Espadas, entonces cada flor (por ser rey de bastos) cuenta como <b>dos</b> tantos en lugar de uno.</li>
+<li><b>No es obligatorio bajar las flores.</b> El rey de bastos como tal todavía sirve para hacer juegos.</li>
+<li>Se puede cantar Mahjong sobre la carta robada para reponer una flor, al estilo "Con la del cuarteto" y <b>cuenta como tal</b> (Otorga el tanto correspondiente).</li>
+<li>Se puede cantar Mahjong sobre una flor bajada si sirve para completar una mano, al estilo "Cuarteto interrumpido", pero no otorga el tanto extra correspondiente.</li>
+</ul>
+
+<h3>3 jugadores, con mazo reducido, sin flores <span class="jp">(Sanma)</span></h3>
+
+<p>Si no se desea jugar con flor, otra variante es optar por hacer que la pierna de rey de Bastos valga siempre 1 tanto.</p>
 <p align="center"><img src="tiles/12b.png"><img src="tiles/12b.png"><img src="tiles/12b.png"></p>
-<p>Como regla adicional, las piernas de Rey de bastos valen siempre 1 tanto, como si fueran caballos.</p>
 
 <h3>5 jugadores</h3>
 <p>Jugar de a 5 jugadores es básicamente jugar de a 4 pero en cada ronda hay un jugador que no juega. Primero se elige al azar un jugador. Este jugador no participará en la primera ronda. Luego al finalizar la primera ronda, antes de rotar el repartidor, el repartidor actual se levanta, y en su lugar se sienta el jugador que no jugó la primera ronda. Luego se rota el repartidor a la derecha. Esto se repite cada vez que cambie el repartidor.</p>
@@ -3942,6 +3987,12 @@ Una escalera y un par.</td>
 <p><b>P: ¿Qué pasa si un jugador canta Pierna, Escalera, o Cuarteto, pero otro jugador canta Mahjong al mismo tiempo o inmediatamente después?</b>
 <br>R: Estos cantos quedan invalidados y sólo cuenta el de Mahjong.</p>
 
+</div><div class="noseparar" id="si_canto_pierna_y_mahjong">
+
+<p><b>P: ¿Puedo cantar Escalera o Pierna si no quedan cartas en el pozo?</b>
+<br>R: No. No se permite ningún canto si se alzó la última carta del pozo, excepto Mahjong.</p>
+
+
 </div><div class="noseparar">
 
 <p><b>P: ¿Puedo bajar dos cuartetos seguidos, o sea, si justo la carta que robé del pozo muerto me sirve para completar otro cuarteto más?</b>
@@ -3961,6 +4012,17 @@ Una escalera y un par.</td>
 
 <p><b>P: Si bajo un cuarteto cerrado ¿La mano se convierte nuevamente en una mano cerrada?</b>
 <br>R: No. Si la mano ya se abrió en un turno anterior por haber bajado un juego (escalera, pierna, o cuarteto abierto), la mano no se puede volver a cerrar. Eso sí, el cuarteto se puede bajar de todas formas y cuenta como cuarteto cerrado.</p>
+
+</div><div class="noseparar">
+
+<p><b>P: ¿Puedo bajar un cuarteto si no quedan más cartas en el pozo?</b>
+<br>R: <b>No</b>. No se puede hacer ningún canto (excepto Mahjong) si no quedan cartas en el pozo normal, y esto incluye bajar un cuarteto cerrado. Porque si bien se puede robar una carta del pozo muerto, es necesario reponer esa carta faltante del pozo muerto con una carta del pozo normal, que está vacío, y por eso no está permitido.</p>
+
+</div><div class="noseparar">
+
+<p><b>P: ¿Qué pasa si canto Mahjong "Con la del cuarteto" y el pozo está vacío? ¿Cuenta también como ganar "Con la última"?</b>
+<br>R: No. En este caso solo cuenta como "Con la del cuarteto" porque "la última carta del pozo" fue a parar al pozo muerto al reponer el cuarteto bajado. "Con la última" solo cuenta si se gana con el último descarte con el pozo vacío, o si se gana con la última carta del pozo normal.</p>
+
 
 </div><div class="noseparar">
 
@@ -4048,19 +4110,15 @@ Una escalera y un par.</td>
 <p><b>P: La ley de descarte es difícil de entender ¿Se puede jugar sin esa regla?</b>
 <br>R: Hay que recordar que esta regla está presente en el Mahjong Riichi original, y que el objetivo de este reglamento es hacer que las reglas sean lo más parecidas posible a eso, para facilitar la transición. Además, la razón de ser de esta regla es poder saber que cartas son seguras para descartar cuando otro jugador canta envido. Una forma simple de entender esto es entender cuáles cartas completan la mano actual, mas allá de que otorguen 1 tanto o no. Si alguna de esas cartas se encuentra en la zona de descarte propia, entonces no se puede cantar Mahjong sobre un descarte. Si <u>ninguno</u> de los jugadores entiende esa regla, se puede jugar sin esa regla, pero sería una variante distinta y las estrategias cambiarían mucho.</p>
 
-</div><div class="noseparar" hidden>
+</div><div class="noseparar">
 
-<p><b>P: ¿Estoy afectado por la regla del <i>Pao</i> si un jugador canta cuarteto? No era necesario para el si su pierna ya contaba para el tanto máximo...</b>
-<br>R: <b>Sí</b>. Si bajó el juego en mesa entonces el jugador que descartó la carta entra en <i>Pao</i>, porque si bien esto no afecta la cantidad de puntos que gane (si gana), sí afecta <u>quien</u> será el que lo pague.</p>
+<p><b>P: ¿Estoy afectado por la regla del <i>Mahjong Regalado</i> si un jugador canta "Cuarteto" sobre mi caballo descartado, pero su mano igual ya contaba como "Tres Caballos" si lo dejaba pasar y se quedaba con la pierna en mano?</b>
+<br>R: <b>Sí</b>. Si bajó el juego en mesa entonces el jugador que descartó la carta efectivamente le regaló el tanto, porque lo que importa es que el tanto máximo queda <u>expuesto</u> completamente en mesa antes de que termine la ronda. No importa si valía de antes de cantar cuarteto o no.</p>
 
-<p>Uno <i>podría</i> suponer, por ejemplo, que la regla del <i>Pao</i> no cuenta si la mano <i>ya cumplía con los requisitos de ser</i> "Tres caballos". Es decir, si tenía ya los otros dos juegos en mesa y el tercer juego era una pierna de caballos de oros oculta en mano, pero decidió robar un descarte para bajarlo como un cuarteto.</p>
+<p>Cabe aclarar una vez mas, que la regla del <i>Mahjong Regalado</i> sólo corre para el último juego bajado en mesa que confirme el tanto. Si por ejemplo, en el caso de "Todo Cuartetos", el último juego bajado es un <u>cuarteto cerrado</u>, o un <u>cuarteto agregado</u>, entonces no cuenta.</p>
 
-<p>La realidad es que las reglas determinan que si los "Tres caballos" quedan completamente <b>expuestos</b> en mesa (las tres piernas y/o cuartetos de caballos), entonces el jugador que hizo el último descarte de ese cuarteto queda afectado por la regla del <i>Pao</i>. No importa si la mano ya contaba como "Tres Caballos" o no. Lo que importa es que los "Tres caballos" fueron confirmados, antes de que termine la ronda. Lo mismo ocurre con "Cuatro Reyes" y "Cuatro Cuartetos".</p>
-
-<p>Cabe aclarar una vez mas, que la regla del <i>Pao</i> sólo corre para el último juego bajado en mesa que confirme el tanto. Si el último juego bajado que lo confirma es un <u>cuarteto cerrado</u>, entonces no cuenta.</p>
-
-<p><b>P: ¿Puede haber más de un jugador en <i>Pao</i> en una ronda?</b>
-<br>R: <b>Sí</b>, aunque es muy poco común. Puede pasar, por ejemplo, que un jugador le entregue el último caballo a otro jugador para completar sus "Tres Caballos" en mesa, y que a su vez, durante la misma ronda, otro jugador le entregue el último rey a otro jugador para completar sus "Cuatro Reyes" en mesa. En este caso el jugador que le haya entregado cada carta sera el <i>Pao</i> respectivo de cada uno de estos potenciales ganadores de la ronda y, dependiendo de quien gane, el <i>Pao</i> correspondiente será quien deba pagar el total o la mitad del costo, según si gana robando del pozo, o de un descarte de otro jugador.</p>
+<p><b>P: ¿Puede haber más de un <i>Mahjong Regalado</i> en una misma ronda?</b>
+<br>R: <b>Sí</b>, aunque es muy poco común. Puede pasar, por ejemplo, que un jugador le entregue el último caballo a otro jugador para completar sus "Tres Caballos" en mesa, y que a su vez, durante la misma ronda, otro jugador le entregue el último rey a otro jugador para completar sus "Cuatro Reyes" en mesa. La regla se aplica de la misma forma.</p>
 
 </div><div class="noseparar">
 
@@ -4717,6 +4775,12 @@ reyes y los palos de las demás cartas porque los vientos en el Mahjong original
 no tienen color alguno, pero por conveniencia, y para respetar el orden de las
 pintas (el borde de las cartas) se usa el orden oro, copa, espada, y basto.</p>
 
+<h3>Sobre el muro muerto</h3>
+
+<p>Muchas reglas fueron ajustadas para hacer que el muro muerto original fuera "compatible" con el pozo muerto. Las únicas excepciones son la posición física de las cartas no es equivalente a la posición física de las fichas del muro, pero siempre que se robe una carta del pozo muerto se deberá reponder una carta del pozo común, para que se mantenga la cantidad necesaria.</p>
+
+<p>En el Mahjong Sanma con Nukidoras, el reglamento original agrega 4 fichas al muro muerto y cada vez que alguien baje una flor (Viento norte) se debe reponer con una ficha del muro muerto en lugar del muro normal. Para simplificarlo, en Mahjong con Cartas Españolas tomamos una carta del pozo normal (porque sino hay que levantar la carta boca arriba, y tomar la carta de abajo, que es medio engorroso) y de todas formas solamente hay 4 reyes de basto en todo el mazo, así que no es necesario mantener el sistema de forma idéntica.</p>
+
 <h3>Sobre los términos traducidos al Español</h3>
 
 <p>Recomiendo siempre usar los términos españolizados, para hacer más sencilla la explicación del juego, pero también puse en gris clarito varios de los términos originales utilizados en japonés para hacer la eventual transición a Mahjong Riichi lo más directa posible.</p>
@@ -4877,8 +4941,8 @@ explicar.</p>
     <td>Ley de descarte<br>o Ley de alpiste</td>
   </tr>
   <tr>
-    <td>Sekinin Barai<br>Pao</td>
-    <td>Regla del "Pao"</td>
+    <td>Sekinin Barai<br>Regla del Pao</td>
+    <td>Regla del "Mahjong Regalado"</td>
   </tr>
   <tr>
     <td>Tenpai</td>
@@ -4911,6 +4975,14 @@ function ocultar_cambios()
 <div class="no-imprimir">
 <p style="font-size:7pt;">Lista de cambios:
 <ul style="font-size:7pt;">
+<li>(v1.13.0) Regla de Pao ha sido renombrada a Mahjong Regalado. Se agregó como variante el caso especial de ganar "Con la del cuarteto"</li>
+<li>Nagashi mangan pasa de llamarse "Empate con solo puntas y negras en descarte" a "Empate sin intermedias" para que sea mas conciso</li>
+<li>Aclaración: No está permitido hacer ningún canto (Excepto Mahjong) si se <u>acaban las cartas del pozo</u>.</li>
+<li>Aclaración: Pregunta frecuente sobre el caso especial de ganar con la del cuarteto con el pozo vacío.</li>
+<li>Aclaración: Bajar un juego también anula el tanto de Victoria Rápida, aún si es un cuarteto cerrado.</li>
+<li>Quito la regla de "o si todos los descartes tienen al menos 18 cartas (tres filas de seis)" de la sección de empate porque lo que ocurre en realidad es que el juego termina cuando se acaban las cartas del pozo, y este caso especial es solo para variantes de menos jugadores.</li>
+<li>Agrego variante de 3 jugadores con mazo reducido y flores (nukidora).</li>
+<li>Actualizo el machete, ahora tiene una lista compacta con los valores de los tantos, y algunos nombres fueron actualizados.</li>
 <li>(v1.12.1) Muevo sección de regla del Pao a la sección de puntajes (originalmente estaba junto a la ley de descarte).</li>
 <li>(v1.12.0) Agrego regla del <i>Pao</i> (Sekinin Barai). Si un jugador completa el yakuman de otro, entonces ese jugador entra en <i>Pao</i>. O sea que si el del yakuman gana robando del pozo, entonces el <i>Pao</i> paga como si hubiera perdido por su descarte; y si gana robando de un descarte de otro, entonces en vez de pagar el total el perdedor, se dividen mitad y mitad el gasto. El <i>Pao</i> paga el total del pozo vacante.</li>
 <li>Aclaración: Si sale un 1 de espadas en el indicador de bonus en la variante de 3 jugadores, la carta bonificada será el 9 de espadas.</li>

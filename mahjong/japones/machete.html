@@ -49,7 +49,7 @@ th{
 <h1  align="center">Mahjong con Cartas Españolas - Hoja de Referencia</h1>
 <hr>
 <div  class="imprimir">
-<table width="100%"><tr>
+<table align="center" width="100%"><tr>
 <td>
 	Para ver la versión en linea de esta pagima, visitar<br>
 	<b>https://patriciocomputacion.com/mahjong</b>
@@ -226,7 +226,7 @@ th{
 		<img src="tiles\1o.png" width="26">
 		<img src="tiles\1o.png" width="26">
 		<img src="tiles\1o.png" width="26">
-		<br>Pierna Triple<br><small>Tres piernas del <b>mismo número</b>.</small></td>
+		<br>Pierna Triple Mixta<br><small>Tres piernas del <b>mismo número</b>.</small></td>
 		
 		<td>
 		<img src="tiles\2e.png" width="18">
@@ -366,7 +366,7 @@ th{
 	<tr align="center">
 		<td colspan="3">
 		<img src="tiles\1e.png" width="39"><img src="tiles\2e.png" width="39"><img src="tiles\3e.png" width="39"><img src="tiles\4e.png" width="39"><img src="tiles\4e.png" width="39"><img src="tiles\4e.png" width="39"><img src="tiles\6e.png" width="39"><img src="tiles\7e.png" width="39"><img src="tiles\8e.png" width="39"><img src="tiles\6e.png" width="39"><img src="tiles\7e.png" width="39"><img src="tiles\8e.png" width="39"><img src="tiles\9e.png" width="39"><img src="tiles\9e.png" width="39">
-		<br>Color puro<br><small>Todas las cartas del 1 al 9 y del mismo palo.</small></th>
+		<br>Color puro<br><small>Todas las cartas del 1 al 9 y del mismo palo.</small></td>
 	</tr>
 </table>
 </p>
@@ -379,7 +379,7 @@ th{
 		<td colspan="2">
 		<img src="tiles\12e.png" width="39"><img src="tiles\9b.png" width="39"><img src="tiles\12e.png" width="39"><img src="tiles\12c.png" width="39"><img src="tiles\1o.png"width="39"><img src="tiles\11o.png" width="39"><br>
 		<img src="tiles\11b.png" width="39"><img src="tiles\9o.png" width="39"><img src="tiles\9e.png" width="39"><img src="tiles\1e.png" width="39"><img src="tiles\v.png" width="39"><img src="tiles\v.png" width="39">
-		<br>Solo puntas y negras en descarte<br><small><b>Empatar</b> (pozo agotado) habiendo descartado únicamente<br>unos, nueves, caballos, y reyes, sin que nadie te haya robado un descarte.</small></td>
+		<br>Empate sin intermedias<br><small><b>Empatar</b> (pozo agotado) habiendo descartado únicamente<br>unos, nueves, caballos, y reyes, sin que nadie te haya robado un descarte.</small></td>
 		<td colspan="2">Mano servida<br><small>Ganar en el primer turno con el descarte de otro jugador.</small></td>
 	</tr>
 </table>
@@ -404,7 +404,7 @@ th{
 		<img src="tiles\7b.png" width="26">
 		<img src="tiles\7b.png" width="26">
 		<img src="tiles\7b.png" width="26">
-		<br>Todas piernas <b>en mano</b></td>
+		<br>Todas piernas <b>en mano</b><br><small>Todas las piernas con cartas propias</small></td>
 		
 		<td><img src="tiles\2b.png" width="26">
 		<img src="tiles\2b.png" width="26">
@@ -488,8 +488,160 @@ th{
 	</tr>
 </table>
 </p>
-
 <p><br><br><br><br><br><br></p>
+
+<!--  style="table-layout: fixed;" -->
+<style>
+.subcenter
+{
+	border-spacing: 0;
+	border-collapse: collapse;
+}
+
+.subcenter img{width: 18px;}
+
+.subcenter td
+{
+	height: 28px;
+	vertical-align: middle;
+	padding: 2;
+}
+
+.tt
+{
+	text-align: center;
+	font-weight: bold;
+}
+
+.jp {color: #8080FF; font-style: italic;}
+</style>
+
+<table border="1" align="center" class="subcenter">
+	<tr>
+		<th colspan="2">C/A</th><th colspan="2">Lista de tantos (Compacta)</th>
+	</tr>
+	
+	<tr><td class="tt">1</td><td class="tt">-</td><td>Cero Yapas <span class="jp">(Pinfu)</span></td>
+	<td>Escaleras, par común, <img src="tiles\4o.png"><img src="tiles\5o.png">&ndash; Espera abierta (<img src="tiles\3o.png"> o <img src="tiles\6o.png">) </td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">-</td><td>Escaleras Idénticas <span class="jp">(Iipeikou)</span></td>
+	<td> <img src="tiles\3b.png"><img src="tiles\3b.png"><img src="tiles\4b.png"><img src="tiles\4b.png"><img src="tiles\5b.png"><img src="tiles\5b.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"></td></tr>
+	
+	</tr><tr><td class="tt">3</td><td class="tt">-</td><td>Doble escaleras idénticas <span class="jp">(Ryanpeikou)</span></td>
+	<td><img src="tiles/1o.png"><img src="tiles/1o.png"><img src="tiles/2o.png"><img src="tiles/2o.png"><img src="tiles/3o.png"><img src="tiles/3o.png"><img src="tiles/4b.png"><img src="tiles/4b.png"><img src="tiles/5b.png"><img src="tiles/5b.png"><img src="tiles/6b.png"><img src="tiles/6b.png"><img src="tiles/c.png"><img src="tiles/c.png"></td>
+	
+	<tr><td class="tt">1</td><td class="tt">-</td><td>Envido <span class="jp">(Riichi)</span></td>
+	<td><img src="tiles/riichi.png" style="width:60px"></td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">-</td><td>Doble Envido <span class="jp">(Doble Riichi)</span></td>
+	<td><img src="tiles/riichi.png" style="width:60px"></td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">-</td><td>Todo Propio <span class="jp">(Menzen Tsuno)</span></td>
+	<td><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"></td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">-</td><td>Victoria Rápida <span class="jp">(Ippatsu)</span></td>
+	<td>&nbsp;</td></tr>
+
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Con la última <span class="jp">(Haitei raoyue/Houtei raoyui)</span></td>
+	<td>Con el pozo vacío*</td></tr>
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Con la del cuarteto <span class="jp">(Rinshan kaihou)</span></td>
+	<td>&nbsp;</td></tr>
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Cuarteto interrumpido <span class="jp">(Chankan)</span></td>
+	<td>&nbsp;</td></tr>		
+	
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Pierna de Caballos</td>
+	<td> <img src="tiles\11e.png"><img src="tiles\11e.png"><img src="tiles\11e.png"> </td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Pierna de Rey propio</td>
+	<td> <img src="tiles\12c.png"><img src="tiles\12c.png"><img src="tiles\12c.png"> &mdash; <img src="tiles\10c.png"> </td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Pierna de Rey de ronda</td>
+	<td> <img src="tiles\12o.png"><img src="tiles\12o.png"><img src="tiles\12o.png"> &mdash; <img src="tiles\pozo.png"><img src="tiles\10o.png"> </td></tr>
+	
+	<tr><td class="tt">1</td><td class="tt">1</td><td>Todo intermedias <span class="jp">(Tanyao)</span></td>
+	<td>Sólo cartas del 2 al 8.</td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">1</td><td>Escalera Triple Mixta <span class="jp">(Sanshoku doujun)</span></td>
+	<td><img src="tiles/1b.png"><img src="tiles/2b.png"><img src="tiles/3b.png"><img src="tiles/1e.png"><img src="tiles/2e.png"><img src="tiles/3e.png"><img src="tiles/1o.png"><img src="tiles/2o.png"><img src="tiles/3o.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"></td></tr>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">1</td><td>Escalera Completa <span class="jp">(Ittsuu)</span></td>
+	<td><img src="tiles/1o.png"><img src="tiles/2o.png"><img src="tiles/3o.png"><img src="tiles/4o.png"><img src="tiles/5o.png"><img src="tiles/6o.png"><img src="tiles/7o.png"><img src="tiles/8o.png"><img src="tiles/9o.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"></td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">1</td><td>Puntas y negras en todo <span class="jp">(Chanta)</span></td>
+	<td><img src="tiles/1o.png"><img src="tiles/2o.png"><img src="tiles/3o.png"><img src="tiles/9b.png"><img src="tiles/9b.png"><img src="tiles/9b.png"><img src="tiles/12b.png"><img src="tiles/12b.png"><img src="tiles/1e.png"><img src="tiles/2e.png"><img src="tiles/3e.png"><img src="tiles/7e.png"><img src="tiles/8e.png"><img src="tiles/9e.png"></td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">2</td><td>Siete pares <span class="jp">(Chiitoitsu)</span></td>
+	<td><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/1o.png"><img src="tiles/1o.png"><img src="tiles/3o.png"><img src="tiles/3o.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/12o.png"><img src="tiles/12o.png"></td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">2</td><td>Pierna triple Mixta <span class="jp">(Sanshoku doukou)</span></td>
+	<td><img src="tiles/3b.png"><img src="tiles/3b.png"><img src="tiles/3b.png"><img src="tiles/3o.png"><img src="tiles/3o.png"><img src="tiles/3o.png"><img src="tiles/3e.png"><img src="tiles/3e.png"><img src="tiles/3e.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"><img src="tiles/c.png"></td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">2</td><td>Tres piernas en mano <span class="jp">(Sanankou)</span></td>
+	<td>Las tres piernas deben ser todas cartas propias.</td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">2</td><td>Tres cuartetos <span class="jp">(Sankantsu)</span></td>
+	<td>&nbsp;</td>
+	
+	</tr><tr><td class="tt">2</td><td class="tt">2</td><td>Todas piernas <span class="jp">(Toitoi)</span></td>
+	<td>&nbsp;</td>
+	
+	</tr><tr><td class="tt">3</td><td class="tt">2</td><td>Puntas en todo <span class="jp">(Junchan)</span></td>
+	<td>Todos los juegos y el par contienen un 1 o un 9.</td>
+	
+	</tr><tr><td class="tt">3</td><td class="tt">2</td><td>Color y negras <span class="jp">(Honiisou)</span></td>
+	<td>&nbsp;</td>
+
+	</tr><tr><td class="tt">4</td><td class="tt">4</td><td>Solo puntas y negras <span class="jp">(Honrotou)</span></td>
+	<td>Vale 2 tantos + 2 por Todas piernas</td>
+	
+	</tr><tr><td class="tt">4</td><td class="tt">4</td><td>Dos caballos y medio <span class="jp">(Shousangen)</span></td>
+	<td><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11b.png"><img src="tiles/11b.png"><img src="tiles/11b.png"><img src="tiles/11o.png"><img src="tiles/11o.png"></td>
+
+	</tr><tr><td class="tt">6</td><td class="tt">5</td><td>Color puro <span class="jp">(Chinitsu)</span></td>
+	<td><img src="tiles/1e.png"><img src="tiles/2e.png"><img src="tiles/3e.png"><img src="tiles/4e.png"><img src="tiles/4e.png"><img src="tiles/4e.png"><img src="tiles/6e.png"><img src="tiles/7e.png"><img src="tiles/8e.png"><img src="tiles/6e.png"><img src="tiles/7e.png"><img src="tiles/8e.png"><img src="tiles/9e.png"><img src="tiles/9e.png"></td>
+
+	<tr><td class="tt">5</td><td class="tt">5</td><td>Empate sin intermedias <span class="jp">(Nagashi mangan)</span></td>
+	<td>Solo puntas y negras en descarte.</td></tr>
+	<tr><td class="tt">5</td><td class="tt">5</td><td>Mano servida <span class="jp">(Renhou)</span></td>
+	<td>Ganando con un descarte.</td></tr>
+
+	<tr><th  colspan="4">Tantos máximos</th></tr>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Bendición <span class="jp">(Tenhou/Chiihou)</span></td>
+	<td>Ganar con la primera carta robada del pozo.</td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Todas piernas en mano <span class="jp">(Suuankou)</span></td>
+	<td>Las cuatro piernas deben ser todas cartas propias.</td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Tres Caballos <span class="jp">(Daisangen)</span></td>
+	<td><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11b.png"><img src="tiles/11b.png"><img src="tiles/11b.png"><img src="tiles/11o.png"><img src="tiles/11o.png"><img src="tiles/11o.png"></td>
+
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Tres reyes y medio <span class="jp">(Shousuushii)</span></td>
+	<td><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img src="tiles/12e.png"><img src="tiles/12e.png"><img src="tiles/12e.png"><img src="tiles/12b.png"><img src="tiles/12b.png"></td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Cuatro reyes <span class="jp">(Daisuushii)</span></td>
+	<td><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img src="tiles/12e.png"><img src="tiles/12e.png"><img src="tiles/12e.png"><img src="tiles/12b.png"><img src="tiles/12b.png"><img src="tiles/12b.png"></td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Todo cuartetos <span class="jp">(Suukantsu)</span></td>
+	<td>&nbsp;</td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Todas negras <span class="jp">(Tsuuiisou)</span></td>
+	<td>Sin cartas del 1 al 9</td>
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Todas puntas <span class="jp">(Chinroutou)</span></td>
+	<td>Sin intermedias ni negras</td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Todas verdes <span class="jp">(Ryuuiisou)</span></td>
+	<td>Sólo 2<img src="tiles/2b.png">, 3<img src="tiles/3b.png">, 4<img src="tiles/4b.png">, 6<img src="tiles/6b.png">, 8<img src="tiles/8b.png">, Caballo<img src="tiles/11b.png"> de bastos.</td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Trece huérfanos <span class="jp">(Kokushi Musou)</span></td>
+	<td><img src="tiles/1b.png"><img src="tiles/9b.png"><img src="tiles/1o.png"><img src="tiles/9o.png"><img src="tiles/1e.png"><img src="tiles/9e.png"><img src="tiles/11e.png"><img src="tiles/11b.png"><img src="tiles/11o.png"><img src="tiles/12o.png"><img src="tiles/12c.png"><img src="tiles/12e.png"><img src="tiles/12b.png"><img src="tiles/c.png"></td>
+	
+	</tr><tr><td colspan="2" class="tt">&#9733;</td><td>Nueve puertas <span class="jp">(Chuuren poutou)</span></td>
+	<td><img src="tiles/1o.png"><img src="tiles/1o.png"><img src="tiles/1o.png"><img src="tiles/2o.png"><img src="tiles/3o.png"><img src="tiles/4o.png"><img src="tiles/5o.png"><img src="tiles/6o.png"><img src="tiles/7o.png"><img src="tiles/8o.png"><img src="tiles/9o.png"><img src="tiles/9o.png"><img src="tiles/9o.png"><img src="tiles/c.png"></td>
+	</tr>
+
+	
+</table>
 
 <style>
 .MsoNormalTable
@@ -693,11 +845,11 @@ th{
 
 <div class="no-imprimir"><br><br><br>
 
-<h1 align="center"><a href="../#en_japones">Volver...</a></h1></div>
+<h1 align="center"><a href=".">Volver...</a></h1></div>
 
 <script src="parametros.js"></script>
 <script>
-console.log("Script cargado con éxito.");
+console.log("Script loaded successfully");
 if (hayParametro("wide"))
 {
 	document.children[0].children[1].style.maxWidth = "98%";
