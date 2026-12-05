@@ -84,7 +84,7 @@ th{
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.13.2, (00:12, 5-12-2026)</small></p>
+<p align="right"><small>Versión 1.13.3, (15:54, 5-12-2026)</small></p>
 
 <hr>
 
@@ -1191,7 +1191,7 @@ robar de descartes. Nota: los cuartetos cerrados también cuentan como "piernas 
 
 
 </div><div class="noseparar"><p><b>Tres cuartetos </b><span class="jp">(Sankantsu)</span> &#8211; Tres cuartetos en mesa, ya sean
-abiertos (robados de descarte) o cerrados (bajados de la mano). </p>
+abiertos (robados de descarte), cerrados (bajados de la mano), o agregados (piernas aumentadas). </p>
 
 
 <p><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b.png"><img src="tiles/2b.png"> <img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/6e.png"><img src="tiles/6e.png"> <img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/8o.png"><img src="tiles/8o.png"></p>
@@ -1310,14 +1310,13 @@ de reyes.</p>
 <img src="tiles/8o.png"><img src="tiles/8o.png"  style="transform: rotate(90deg);"><img src="tiles/8o.png"><img src="tiles/8o.png">
 </p>
 
-<div class="noseparar"><p id="trece_huerfanos"><b><i>Trece huérfanos </i></b><span class="jp">(Kokushi Musou)</span> &#8211; Mano especial formada por un
-uno y un nueve de cada uno de los tres palos, más los cuatro reyes distintos, y
+<div class="noseparar"><p id="trece_huerfanos"><b><i>Trece huérfanos </i></b><span class="jp">(Kokushi Musou)</span> &#8211; Mano especial formada por un uno y un nueve de cada uno de los tres palos, más los cuatro reyes distintos, y
 los tres caballos distintos, más una carta extra repetida. Como es una mano especial, solo se puede hacer con mano cerrada.</p>
 
 <p><img src="tiles/1b.png"><img src="tiles/9b.png"><img src="tiles/1o.png"><img src="tiles/9o.png"><img src="tiles/1e.png"><img src="tiles/9e.png"><img src="tiles/11e.png"><img src="tiles/11b.png"><img src="tiles/11o.png"><img src="tiles/12o.png"><img src="tiles/12c.png"><img src="tiles/12e.png"><img src="tiles/12b.png">
 + <img src="tiles/1b.png"></p></div>
 
-<p>Nota: la carta repetida puede ser cualquiera de las mostradas aquí arriba, y <u>no es necesario que sea la última que falte para que la mano se considere lista</u>. Pero si se tienen exactamente estas 13 cartas distintas en la mano, se logra una espera rarísima de 13 cartas (cualquiera de las negras o puntas completa la mano!).</p>
+<p>Nota: la carta repetida puede ser cualquiera de las mostradas aquí arriba, y <u>no es necesario que sea la última que falte para que la mano se considere lista</u>. Pero si se tienen exactamente estas 13 cartas distintas en la mano, se logra una espera rarísima de 13 cartas (¡cualquiera de las negras o puntas completa la mano!).</p>
 
 <div class="noseparar"><p id="todas_negras"><b>Todas negras </b><span class="jp">(Tsuuiisou)</span> &#8211; Mano formada exclusivamente por
 caballos y reyes.</p>
@@ -2989,7 +2988,7 @@ y
 </div>
 <p>Si el ganador de la ronda ganó robando de un descarte de otro jugador, este otro jugador deberá pagar el <b>total del pozo vacante</b> (<b>300</b> en este caso). Si no, si el ganador gana robando del pozo, <b>los otros tres jugadores deberán pagar un tercio cada uno</b> (100). Cabe aclarar que estos puntos se contabilizan al final como puntos extras, luego de haber sacado las cuentas de los tantos y yapas de la mano.</p>
 
-<p>En el caso excepcional de tener dividir los gastos a la mitad por la regla del "Mahjong Regalado", los puntos del pozo vacante <u>no se dividen</u>, y los pagará el jugador al que se le cantó "Mahjong".</p>
+<p>En el caso excepcional de tener que dividir los gastos a la mitad por la regla del "Mahjong Regalado", los puntos del pozo vacante <u>no se dividen</u>, y los pagará el jugador al que se le cantó "Mahjong".</p>
 
 <p>Si el repartidor gana la ronda, el repartidor <u>sigue siendo repartidor y la ronda se "vuelve a jugar"</u> <span class="jp">(Renchan)</span>, o sea que <b>no se avanza el contador de rondas y no se rotan las sotas</b>.</p>
 
@@ -3079,8 +3078,8 @@ y
 <hr>
 <h1 id="empate">Empate</h1>
 
-<p>Si se acaban las cartas del pozo <span class="jp">(Ryuukyoku)</span>, la ronda termina en <b>empate</b>,
-y pasa a ser repartidor el jugador de la derecha del repartidor actual (Se pasa a la siguiente ronda).
+<p>Si se acaban las cartas del pozo, el último jugador hace su descarte, y nadie canta Mahjong, la ronda termina en <b>empate</b> <span class="jp">(Ryuukyoku)</span>, y se pasa a la siguiente ronda. Pasa a ser repartidor el jugador de la derecha del repartidor actual.
+
 Además, se agregan 300 puntos al <b>pozo vacante</b>.</p>
 
 <p>Todos los jugadores que hayan cantado envido <span class="jp">(riichi)</span>,
@@ -3095,7 +3094,7 @@ o nadie mostró la mano, entonces no se reparte nada.</p>
 	<tr>
 		<th>Cantidad de jugadores<br>con las manos listas</th>
 		<th colspan="4">Cantidad a descontar</th>
-	`</tr>
+	</tr>
 	<tr>
 		<th>1 jugador</th>
 		<td>+3000&nbsp;</td>
@@ -3328,6 +3327,8 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 <li>A propósito de esto, la regla de que la partida termine si la última ronda la gana el repartidor y este es el jugador con más puntos en total a veces no se toma y se considera que la ronda debe repetirse pues la ganó el repartidor. Esto puede hacer que la partida se extienda innecesariamente pero es una regla común en algunos torneos internacionales.</li>
 <br>
 <li>Algunas variantes cambian la validez de algunos tantos especiales. Por ejemplo no considerar "Empate sin intermedias" y "Mano servida" como tantos válidos. O hacer que no se pueda cantar Mahjong si la mano no vale un tanto sin la carta final <span class="jp">(Atozuke)</span>.</li>
+<br>
+<li>La mano queda congelada si se canta envido, o sea que no se puede bajar ningún juego que altere la estructura de la mano. Hay un caso especial para los cuartetos cerrados porque en la gran mayoría de los casos, una pierna en la mano se puede convertir en cuarteto sin que cambie la estructura de la mano si se roba del pozo la cuarta carta necesaria (Los cuartetos cerrados también cuentan como piernas en mano). Por eso, la mayoría de variantes de Mahjong permiten bajar cuartetos cerrados a pesar de haber cantado Envido.</li>
 <br>
 <li>El tanto de ganar "Con la del cuarteto" a veces se considera también afectada por la regla del "Mahjong Regalado". O sea que si alguien baja un cuarteto abierto (con un descarte de un jugador) y luego la carta robada del pozo muerto sirve para cantar Mahjong, entonces se contabiliza como que ganó por robar del descarte de aquel jugador que posibilitó bajar el cuarteto abierto.</li>
 
@@ -3697,7 +3698,7 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 <img src="tiles/6o.png"><img src="tiles/7o.png"><img src="tiles/8o.png">
 <img src="tiles/3b.png"><img src="tiles/12c.png"><img src="tiles/12c.png"><img style="outline: 2px solid red;"  src="tiles/12b.png"> &nbsp;&nbsp;&nbsp;&nbsp; <img src="tiles/4e.png" style="transform: rotate(90deg);"><img src="tiles/2e.png"><img src="tiles/3e.png"></p>
 
-<p>Si un jugador tiene una "flor" en la mano puede cantar <b>"¡Flor!"</b> y bajar esa carta sola en la mesa como si fuera un juego (no un descarte). Luego de bajar la carta en la mesa debe robar una carta del pozo para reponer la carta faltante de su mano, y continúa siendo su turno. Cada flor en mesa añade <b>un tanto extra</b> al valor de la mano.</p>
+<p>Si un jugador tiene un Rey de Bastos en la mano puede cantar <b>"¡Flor!"</b> y bajar esa carta sola en la mesa como si fuera un juego (no un descarte). Luego de bajar la carta en la mesa debe robar una carta del pozo para reponer la carta faltante de su mano, y continúa siendo su turno. Cada flor en mesa añade <b>un tanto extra</b> al valor de la mano.</p>
 
 <p>Las flores pueden colocarse adelante de los juegos, para que no se confundan con los juegos bajados, ni con los descartes.</p>
 
@@ -3715,6 +3716,7 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 <ul><li>Si bien las flores bajadas en mesa no cuentan como parte de la mano (Se puede ganar por ejemplo con "Todo intermedias" a pesar de haber bajado flores) si el indicador de bonus es el Rey de Espadas, entonces cada flor (por ser rey de bastos) cuenta como <b>dos</b> tantos en lugar de uno.</li>
 <li><b>No es obligatorio bajar las flores.</b> El rey de bastos como tal todavía sirve para hacer juegos.</li>
 <li>Se puede cantar Mahjong sobre la carta robada para reponer una flor, al estilo "Con la del cuarteto" y <b>cuenta como tal</b> (Otorga el tanto correspondiente).</li>
+<li>Se pueden bajar flores aún si la mano está congelada por cantar envido.</li>
 <li>Se puede cantar Mahjong sobre una flor bajada si sirve para completar una mano, al estilo "Cuarteto interrumpido", pero no otorga el tanto extra correspondiente.</li>
 </ul>
 
@@ -3775,7 +3777,7 @@ descarte</b> en toda la ronda, y <i>sólo</i> podrá ganar si roba la carta que 
 </tr></table>
 <ul>Cosas para tener en cuenta:
 <li>La escalera <b>NO</b> puede pegar la vuelta (8-9-1 no es una escalera valida, tampoco lo es 9-1-2).</li>
-<li>Con los <b>caballos</b> no se pueden hacer escaleras, solo piernas.</li></ul>
+<li>Con los <b>caballos</b> no se pueden hacer escaleras, solo piernas, o el par.</li></ul>
 
 <p>O sea que las manos completas posibles son, o <b>una pierna y un par</b>, o <b>una escalera y un par</b>.</p>
 
@@ -3946,7 +3948,7 @@ Una escalera y un par.</td>
 <h2 id="preguntas_frecuentes"><span>Preguntas frecuentes</span></h2>
 
 <p><b>P: No tengo cartas españolas. ¿Puedo jugar con cartas francesas?</b>
-<br>R: Sí, pero no es recomendable porque los colores pueden confundir. Hay que asegurarse que hayan la cantidad correcta de cartas en el mazo Hay que quitar también los dieces y las jotas ocupan el lugar de las sotas. Los aces cuentan como unos.</p>
+<br>R: Sí, pero no es recomendable porque los colores pueden confundir. Hay que asegurarse que hayan la cantidad correcta de cartas en el mazo. Hay que quitar también los dieces y las jotas ocupan el lugar de las sotas. Los aces cuentan como unos.</p>
 
 <p><b>P: ¿Puedo jugar con menos de 4 mazos, o con mazos de 40 cartas en vez de 50?</b>
 <br>R: <b>No.</b> Es necesario que sean 4 mazos para que hayan 4 copias de cada carta, y es necesario que hayan ochos y nueves. Por eso hay que usar los mazos de 50 cartas. Los mazos de <b>48 cartas</b> también sirven porque son iguales a los de 50 cartas pero sin comodines.</p>
@@ -3987,10 +3989,15 @@ Una escalera y un par.</td>
 <p><b>P: ¿Qué pasa si un jugador canta Pierna, Escalera, o Cuarteto, pero otro jugador canta Mahjong al mismo tiempo o inmediatamente después?</b>
 <br>R: Estos cantos quedan invalidados y sólo cuenta el de Mahjong.</p>
 
-</div><div class="noseparar" id="si_canto_pierna_y_mahjong">
+</div><div class="noseparar">
 
 <p><b>P: ¿Puedo cantar Escalera o Pierna si no quedan cartas en el pozo?</b>
 <br>R: No. No se permite ningún canto si se alzó la última carta del pozo, excepto Mahjong.</p>
+
+</div><div class="noseparar">
+
+<p><b>P: ¿Puedo cantar Escalera o Pierna si otro jugador cantó Envido?</b>
+<br>R: Si, por supuesto. Si un jugador canta envido, solo ese jugador tiene la mano congelada, los demás no tienen ninguna restricción y pueden seguir haciendo cantos, incluso sobre ese mismo descarte del envido.</p>
 
 
 </div><div class="noseparar">
@@ -4013,6 +4020,11 @@ Una escalera y un par.</td>
 <p><b>P: Si bajo un cuarteto cerrado ¿La mano se convierte nuevamente en una mano cerrada?</b>
 <br>R: No. Si la mano ya se abrió en un turno anterior por haber bajado un juego (escalera, pierna, o cuarteto abierto), la mano no se puede volver a cerrar. Eso sí, el cuarteto se puede bajar de todas formas y cuenta como cuarteto cerrado.</p>
 
+</div><div class="noseparar" id="cuarteto_cerrado_con_envido">
+
+<p><b>P: ¿Puedo bajar un cuarteto cerrado si canté envido?</b>
+<br>R: En algunas variantes de Mahjong, sí, pero debe incluir la carta robada del pozo, y se tiene que tener cuidado que esto no cambie la estructura de la mano. Para este reglamento, no está permitido bajar un Cuarteto Cerrado si se cantó envido.</p>
+
 </div><div class="noseparar">
 
 <p><b>P: ¿Puedo bajar un cuarteto si no quedan más cartas en el pozo?</b>
@@ -4034,7 +4046,7 @@ Una escalera y un par.</td>
 </div><div class="noseparar">
 
 <p><b>P: ¿Puedo cantar envido si tengo un cuarteto en mesa?</b>
-<br>R: Depende. Si es un cuarteto cerrado (formado todo con cartas propias, no robadas), entonces sí, porque la mano sigue siendo cerrada. Pero si es un cuarteto abierto (formado robando de un descarte, o por aumentar una pierna), entonces no, porque la mano se considera abierta por usar un descarte ajeno. Los cuartetos propios se representan en mesa con las dos cartas de los extremos puestas boca abajo.</p>
+<br>R: Depende, sólo se puede cantar envido con la mano cerrada. O sea que si hay cuartetos en mesa, tienen que ser todos cerrados, o sea todos hechos con cartas propias. Si hay algún cuarteto abierto (formado robando de un descarte, o por aumentar una pierna), entonces no, porque la mano se considera abierta por usar un descarte ajeno. Los cuartetos cerrados se representan en mesa con las dos cartas de los extremos puestas boca abajo.</p>
 
 </div><div class="noseparar">
 
@@ -4102,9 +4114,6 @@ Una escalera y un par.</td>
 <p><b>P: ¿Qué pasa si canto envido pero no tengo la <a href="#esperas">mano lista</a>?</b>
 <br>R: <i>No se puede cantar envido si no tenés la mano lista porque cantar envido <u>deja la mano congelada</u></i>, o sea que a partir de ese momento no se puede cambiar ninguna carta de la mano. Esto quiere decir que se tiene que poder cantar Mahjong con una carta del pozo, o robando de un descarte. Si cantas Envido sin tener la mano lista, podrás ser penalizado, porque si la ronda termina en empate, hay que mostrar las manos para demostrar que estaba la mano lista. Como cantaste envido pero la mano no estaba lista, <a href="#penalizaciones">recibís una penalización y la ronda debe jugarse de nuevo</a>.</p>
 
-<p><b>P: ¿Puedo bajar un cuarteto <u>propio</u> luego de cantar envido?</b>
-<br>R: La mayoría de variantes del Mahjong Riichi permiten bajar un cuarteto cerrado luego de haber cantado envido siempre y cuanto no se modifique la estructura de la mano y <u>no se cambie la espera</u>, pero <b>como esto es difícil de explicar y además se presta para cometer errores o hacer trampa</b>, es preferible <b>no</b> permitir que se baje ningún juego luego de haber cantado envido, para asegurar que la mano quede <u>congelada</u> y no pierda la condición de "mano lista". Si se puede comprobar que la espera <b>cambió</b> al momento de bajar el cuarteto, o si la ronda termina en empate y se descubre que el jugador ya no tiene la mano lista, el jugador puede quedar penalizado y la ronda deberá jugarse de nuevo. Por lo tanto, en reglas generales <b>no está permitido</b>, <i><b>pero</b></i> puede permitirse como regla de la casa.</p>
-
 </div><div class="noseparar">
 
 <p><b>P: La ley de descarte es difícil de entender ¿Se puede jugar sin esa regla?</b>
@@ -4125,7 +4134,7 @@ Una escalera y un par.</td>
 <p><b>P: ¿Se puede jugar al Mahjong <a href="#tibet">Tibetano</a> con un mazo común de 40 cartas?</b>
 <br>R: Técnicamente sí, pero solo hasta la etapa 2, porque todas las cartas son del mismo palo. Así que se puede usar un mazo común y corriente de 40 cartas, o uno de 50 sin las sotas ni los reyes, ni los comodines, y simplemente ignorar los palos y asumir que son todas del mismo palo.</p>
 
-<p>En la Etapa 3 hay que incorporar un nuevo palo, así que lo que se puede hacer es mezclar 2 mazos de cartas idénticos, y asumir que las espadas y los bastos son el mismo palo, y que los oros y las copas son el mismo palo. De cualquier forma, el objetivo del Método Tíbet es explicar de forma progresiva las reglas del Mahjong para finalmente acabar jugando una partida completa del Mahjong, así que ya se debería tener un mazo de Mahjong preparado con 4 mazos de 50 cartas de antemano, con lo cual hacer el mazo de Tíber con las copas sobrantes debería ser más simple que andar juntando mazos extras.</p>
+<p>En la Etapa 3 hay que incorporar un nuevo palo, así que lo que se puede hacer es mezclar 2 mazos de cartas idénticos, y asumir que las espadas y los bastos son el mismo palo, y que los oros y las copas son el mismo palo. De cualquier forma, el objetivo del Método Tíbet es explicar de forma progresiva las reglas del Mahjong para finalmente acabar jugando una partida completa del Mahjong, así que ya se debería tener un mazo de Mahjong preparado con 4 mazos de 50 cartas de antemano, con lo cual hacer el mazo de Tíbet con las copas sobrantes debería ser más simple que andar juntando mazos extras.</p>
 
 </div><div class="noseparar">
 
@@ -4456,7 +4465,7 @@ R: <b>No</b>, vale solo 13 tantos. Si bien merece un aplauso, la cantidad máxim
 
 
 <p>El objetivo de este juego es lograr hacer una copia lo más
-exacta posible de las reglas del Mahjong Riichi para poderse jugar con cartas
+exacta posible de las reglas del Mahjong Riichi para que se pueda jugar con cartas
 comunes de la baraja española, y traducir todos los términos para que
 explicarlo sea lo más fácil y sencillo posible, si ya se está acostumbrado a
 jugar otros juegos con cartas españolas, como por ejemplo el Mus, la escoba, el
@@ -4777,7 +4786,7 @@ pintas (el borde de las cartas) se usa el orden oro, copa, espada, y basto.</p>
 
 <h3>Sobre el muro muerto</h3>
 
-<p>Muchas reglas fueron ajustadas para hacer que el muro muerto original fuera "compatible" con el pozo muerto. Las únicas excepciones son la posición física de las cartas no es equivalente a la posición física de las fichas del muro, pero siempre que se robe una carta del pozo muerto se deberá reponder una carta del pozo común, para que se mantenga la cantidad necesaria.</p>
+<p>Muchas reglas fueron ajustadas para hacer que el muro muerto original fuera "compatible" con el pozo muerto. Las únicas excepciones son que la posición física de las cartas no es equivalente a la posición física de las fichas del muro, pero siempre que se robe una carta del pozo muerto se deberá reponder una carta del pozo común, para que se mantenga la cantidad necesaria.</p>
 
 <p>En el Mahjong Sanma con Nukidoras, el reglamento original agrega 4 fichas al muro muerto y cada vez que alguien baje una flor (Viento norte) se debe reponer con una ficha del muro muerto en lugar del muro normal. Para simplificarlo, en Mahjong con Cartas Españolas tomamos una carta del pozo normal (porque sino hay que levantar la carta boca arriba, y tomar la carta de abajo, que es medio engorroso) y de todas formas solamente hay 4 reyes de basto en todo el mazo, así que no es necesario mantener el sistema de forma idéntica.</p>
 
@@ -4795,7 +4804,7 @@ pintas (el borde de las cartas) se usa el orden oro, copa, espada, y basto.</p>
 <li><span class="jp">Kuikae:</span> No se puede descartar una carta idéntica a la robada para bajar un juego, ni tampoco la otra punta de una escalera completa si se canta "Escalera".</li>
 <li><span class="jp">Tobi:</span> La partida finaliza si algún jugador cae en bancarrota (Puntaje por debajo de los 0 puntos).</li>
 <br>
-<li><span class="jp">Sekinin Barai:</span> Si un jugador confirma el Daisangen o Daisuushii de otro jugador, deberá pagarle el total si gana por Tsumo, o la mitad si gana por Ron sobre un jugador distinto.</li>
+<li><span class="jp">Sekinin Barai:</span> Si un jugador confirma el Daisangen, Daisuushii, o Suukantsu de otro jugador, deberá pagarle el total si gana por Tsumo, o la mitad si gana por Ron sobre un jugador distinto.</li>
 <br>
 <li><span class="jp">Mochiten:</span> Los jugadores comienzan con 25000 puntos.</li>
 <li><span class="jp">Oka/Uma:</span> No se calculan puntos "Oka" ni "Uma". O sea que no hay "apuesta inicial" y los puntos finales son los que quedan.</li>
@@ -4820,7 +4829,7 @@ pintas (el borde de las cartas) se usa el orden oro, copa, espada, y basto.</p>
 
 <li><span class="jp">Kiriage Mangan:</span> Una mano de 4 tantos y 20 yapas, o 3 tantos y 50 yapas, se puntúa como si fuera de 5 tantos. </li>
 <li><span class="jp">Kazoe Yakuman:</span> 13 tantos es el máximo. No se acumulan múltiples Yakuman.</li>
-<li><span class="jp">Furiten Riichi:</span> Se puede cantar envido aún en ley de alpiste.</li>
+<li><span class="jp">Furiten Riichi:</span> A pesar de ser totalmente contraproducente, se puede cantar envido aún en ley de descarte.</li>
 <li><span class="jp">Riichi ato no ankan:</span> No se permite bajar un cuarteto luego de cantar envido, aún si esto no cambia la mano.</li>
 <li>"Todas verdes" puede tener caballos de basto (dragon verde), pero no son obligatorios.</li>
 
@@ -4975,6 +4984,8 @@ function ocultar_cambios()
 <div class="no-imprimir">
 <p style="font-size:7pt;">Lista de cambios:
 <ul style="font-size:7pt;">
+<li>(v1.13.3) Varias correcciones ortográficas menores.</li>
+<li>Se agrego cuarteto cerrado durante envido a las reglas de la casa, y preguntas frecuentes.</li>
 <li>(v1.13.2) Preguntas frecuentes, si ya hay 4 cartas bonificadas, no se dan vuelta más.</li>
 <li>(v1.13.1) Corrección de errores (Un ejemplo estaba mal).</li>
 <li>(v1.13.0) Regla de Pao ha sido renombrada a Mahjong Regalado. Se agregó como variante el caso especial de ganar "Con la del cuarteto"</li>
