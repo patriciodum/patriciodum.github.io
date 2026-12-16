@@ -65,7 +65,7 @@ th{
 	display: inline;
 }
 
-@supports (writing-mode: vertical-lr)
+@supports (writing-mode: tb-rl)
 {
 	.texto-vertical-no-soportado
 	{
@@ -73,7 +73,7 @@ th{
 	}
 	.texto-vertical
 	{
-		writing-mode: vertical-lr;
+		writing-mode: tb-rl;
 		transform: rotate(180deg);
 	}
 }
