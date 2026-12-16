@@ -65,18 +65,25 @@ th{
 	display: inline;
 }
 
-@supports (writing-mode: tb-rl)
+@supports (display: block)
 {
 	.texto-vertical-no-soportado
 	{
 		display: none;
 	}
-	.texto-vertical
-	{
-		writing-mode: tb-rl;
-		transform: rotate(180deg);
-	}
 }
+
+.texto-vertical
+{
+	text-align: left;
+	transform: rotate(-90deg) translateX(-26px);
+	white-space: nowrap;
+	max-width: 26px;
+	height: 100px;
+	overflow: visible
+}
+
+
 </style>
 <h1 align="center">Mahjong con cartas españolas</h1>
 <table width="100%" height="100"><tr><td>
@@ -84,7 +91,7 @@ th{
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.14.1, (01:04, 16-12-2026)</small></p>
+<p align="right"><small>Versión 1.14.2, (13:21, 16-12-2026)</small></p>
 
 <hr>
 
@@ -182,7 +189,7 @@ function cambiar_a(n)
 <br>
 Si el texto no se muestra correctamente, <a href="japones/compatible.html">haga clic aquí para ver una versión anterior sin Javascript.</a></span></p>
 
-<p hidden class="texto-vertical-no-soportado" style="color:red;"><b>Atención:</b> Este navegador web no está actualizado, y las tablas con texto vertical se mostrarán mal (Rey de ronda).</p>
+<p hidden class="texto-vertical-no-soportado" style="color:red;"><b>Atención:</b> Este navegador no está actualizado. Las tablas con texto vertical y las imágenes rotadas o escaladas se podrían mostrar mal. Para ver una versión con fichas de Mahjong Japonés, <a href="japones/compatible.html">haga clic aquí.</a></p>
 
 <div  class="imprimir">
 <table width="100%"><tr>
@@ -1052,14 +1059,17 @@ Cartas en mesa &nearr; &nbsp;&nbsp;&nbsp;
 
 <p>Entre paréntesis se encuentra el nombre original de cada mano en japonés, como referencia, pero se recomienda siempre usar los nombres en español para hacer más simple la explicación.</p>
 
-<p><small><b>Nota:</b> Para cualquiera de estas manos, <b>un <u>cuarteto</u> también cuenta como una pierna</b>. Pero obviamente una pierna no cuenta como cuarteto.</small></p>
+<p><small><b>Nota:</b> Para cualquiera de estas manos, <b>un <u>cuarteto</u> también cuenta como una pierna</b>. Pero obviamente una pierna no cuenta como cuarteto. Además donde diga "cartas en mano" quiere decir "cartas propias", o sea que los Cuartetos <u>Cerrados</u> cuentan como "cartas en mano", a pesar de estar en mesa.</small></p>
 
 <div class="noseparar"><h2><b>1</b> tanto <span class="jp">(Yakuhai)</span></h2>
 
+<p>Estos tantos son relevantes porque son juegos individuales que otorgan <span data-ssml-sub-alias="un tanto">1 tanto</span> sin importar la circunstancia en la que fueron obtenidos.</p>
+
 <p id="pierna_de_caballos"><b>Pierna de caballos </b>&#8211; Tres del mismo caballo. Cada pierna de caballos otorga 1 tanto por separado.</p>
 
-<p hidden><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"></p>
-<table width="100%" style="table-layout: fixed;"><tr>
+<p><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"></p>
+
+<table hidden width="100%" style="table-layout: fixed;"><tr>
 <td><img src="tiles/11o.png"><img src="tiles/11o.png"><img src="tiles/11o.png"><br>Caballos de oro <span class="jp">(Haku)</span></td>
 <td><img src="tiles/11b.png"><img src="tiles/11b.png"><img src="tiles/11b.png"><br>Caballos de basto <span class="jp">(Hatsu)</span></td>
 <td><img src="tiles/11e.png"><img src="tiles/11e.png"><img src="tiles/11e.png"><br>Caballos de espada <span class="jp">(Chun)</span></td>
@@ -1075,13 +1085,11 @@ Cartas en mesa &nearr; &nbsp;&nbsp;&nbsp;
 </div><div class="noseparar">
 <p id="pierna_de_rey_de_ronda"><b>Pierna de Rey de ronda</b> &#8211; Tres del rey de la ronda.
 Por ejemplo, tres reyes de oro, si es de la primera a la cuarta ronda (Oros-1 a Oros-4). O tres reyes de copa si
-es de la quinta a la octaba ronda (Copas-1 a Copas-4). (Ver la sección <a href="#siguiente_ronda">Siguiente ronda</a> para más
+es de la quinta a la octava ronda (Copas-1 a Copas-4). (Ver la sección <a href="#siguiente_ronda">Siguiente ronda</a> para más
 información)</p>
 
 <p><img src="tiles/12o.png"><img src="tiles/12o.png"><img src="tiles/12o.png">
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; <img src="tiles/pozo_s.png"> (<img src="tiles/10o.png"> &larr; Sota de la ronda, al lado del pozo)</p>
-
-<p>Estos tres juegos son importantes, y se conocen en japonés con el nombre de <span class="jp">"Yakuhai"</span>, porque son juegos individuales que otorgan <span data-ssml-sub-alias="un tanto">1 tanto</span> sin importar la circunstancia en la que fueron obtenidos.</p>
 
 <p>Si el rey de la ronda y el rey propio <u>coinciden</u>, y se consigue una pierna de ese rey, se suman ambos tantos por separado (Vale 2). Además si el <b>par</b> está conformado por alguna de estas cartas, la mano obtiene 2 yapas (Las <a href="#tabla_de_yapas">yapas</a> se explican en una sección más adelante)</p>
 
@@ -4601,19 +4609,19 @@ Este es el aspecto de las cartas:
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/tiles/12c.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/tiles/12e.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/tiles/12b.png"></td>
-<td align="center"><img src="https://patriciocomputacion.com/mahjong/tiles/11b.png"></td>
+<td align="center"  style="border-left: 1px solid #aaa;"><img src="https://patriciocomputacion.com/mahjong/tiles/11b.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/tiles/11e.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/tiles/11o.png"></td>
 
 </tr><tr>
 
-<td align="center">Viento<br>del Este</td>
-<td align="center">Viento<br>del Sur</td>
-<td align="center">Viento<br>del Oeste</td>
-<td align="center">Viento<br>del Norte</td>
-<td align="center">Dragón<br>Verde</td>
-<td align="center">Dragón<br>Rojo</td>
-<td align="center">Dragón<br>Blanco</td>
+<td align="center">Rey<br>de Oros</td>
+<td align="center">Rey<br>de Copas</td>
+<td align="center">Rey<br>de Espadas</td>
+<td align="center">Rey<br>de Bastos</td>
+<td align="center"  style="border-left: 1px solid #aaa;">Caballo<br>de Bastos</td>
+<td align="center">Caballo<br>de Espadas</td>
+<td align="center">Caballo<br>de Oros</td>
 
 </tr></table>
 
@@ -4716,7 +4724,7 @@ Este es el aspecto de las cartas:
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/12c.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/12e.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/12b.png"></td>
-<td align="center"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/11b.png"></td>
+<td align="center"  style="border-left: 1px solid #aaa;"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/11b.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/11e.png"></td>
 <td align="center"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/11o.png"></td>
 
@@ -4726,7 +4734,7 @@ Este es el aspecto de las cartas:
 <td align="center">Sur (Nan)</td>
 <td align="center">Oeste (Shaa)</td>
 <td align="center">Norte (Pei)</td>
-<td align="center">Dragón Verde (Hatsu)</td>
+<td align="center"  style="border-left: 1px solid #aaa;">Dragón Verde (Hatsu)</td>
 <td align="center">Dragón Rojo (Haku)</td>
 <td align="center">Dragón Blanco (Chun)</td>
 
@@ -4760,12 +4768,15 @@ Este es el aspecto de las cartas:
 
 
 </div>
+
+
+
 <p>Los <b>oros</b> corresponden a los <b>círculos</b>, los <b>bastos</b>
 corresponden a los <b>bambúes</b>, las <b>espadas</b> corresponden a los <b>caracteres</b>.</p>
 
+<p>Los caracteres japoneses usados por las fichas de caracteres (Man) en el Mahjong tradicional son 一, 二, 三, 四, 五, 六, 七, 八, y 九, y representan los números del 1 al 9 respectivamente.</p>
 
-<p>Los <b>honores </b>son representados por las <b>cartas
-&#8220;negras&#8221;</b>, es decir, los caballos y los reyes.</p>
+<p>Los <b>honores </b>son representados por las <b>cartas &#8220;negras&#8221;</b>, es decir, los caballos y los reyes.</p>
 
 
 <p>Los <b>caballos</b> representan a los <b>dragones</b>: El
@@ -4773,11 +4784,12 @@ caballo de espadas es el <b>dragón rojo</b>, el caballo de bastos es el <b>drag
 verde</b>, y el caballo de oro es el <b>dragón blanco</b>. Hacer que el caballo de basto sea el dragón verde es lógico para que la mano "Todas Verdes" tenga mayor sentido, a pesar que no se puedan usar el 1-5-6-7-9 de bastos. La decisión de hacer que los caballos vayan "al revés" de los reyes (Espada -> Oros -> Bastos) no es solo capricho sino que es también para mantener la relación entre los caracteres y el dragón rojo (espadas), y los círculos y el dragón blanco (oros). Esto no es relevante para el juego pero se mantiene la tradición de que el dragón rojo tiene similitudes con los caracteres. Y el dragón blanco queda asociado con los círculos por descarte.</p>
 <p><img src="https://patriciocomputacion.com/mahjong/japones/tiles/1e.png" width="27"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/2e.png" width="27"><img src="https://patriciocomputacion.com/mahjong/japones/tiles/3e.png" width="27"> ↔ <img src="https://patriciocomputacion.com/mahjong/japones/tiles/11e.png" width="27"></p>
 
+<p>Los caracteres japoneses usados por los dragones son 白 (haku), 發 (hatsu), y 中 (chun).</p>
 
 <p>Los <b>reyes</b> de oro, copa, espada, y basto, representan
 respectivamente a los <b>vientos</b> del <b>este</b>, <b>sur</b>, <b>oeste</b>,
 y <b>norte</b>. Asimismo, los palos de <b>oro</b>, <b>copa</b>, <b>espada</b>,
-y <b>basto</b>, representan esos vientos en ese orden, y <b>oro</b> es la <b>mano</b>.</p>
+y <b>basto</b>, representan esos vientos en ese orden, y <b>oro</b> es la <b>mano</b>. Los caracteres japoneses usados por los vientos en las fichas de Mahjong tradicionales son 東 (Ton), 南 (Naan), 西 (Sha), y 北 (Pei).</p>
 
 
 <p>Nótese que no hay correlación alguna entre los palos de los
@@ -4986,6 +4998,11 @@ function ocultar_cambios()
 <div class="no-imprimir">
 <p style="font-size:7pt;">Lista de cambios:
 <ul style="font-size:7pt;">
+<li>(v1.14.2) Se cambió la forma en la que se renderiza el texto vertical en las tablas del orden de las rondas, para que renderice bien en navegadores desactualizados.</li>
+<li>Corregido mensaje de navegador desactualizado (Internet Explorer, Trident).</li>
+<li>Agregados caracteres japoneses al anexo de traducción (fichas de man, vientos, y dragones).</li>
+<li>Se cambió la tabla del final del machete (hoja de referencia) para que se muestre la comparación entre las cartas españolas y las fichas de Mahjong tradicionales.</li>
+<li>Se cambió la sección en la tabla de tantos en la hoja de referencia, la parte de "Doble escaleras idénticas", para que se entienda mejor que sólo vale con mano cerrada.</li>
 <li>(v1.14.1) Corregido formato en el cuadro de puntajes desglosado. Habían varios carteles con el número 0.</li>
 <li>Reglas de la casa: Las apuestas de envido van a un pozo vacante en caso de empate.</li>
 <li>Tres/Todas piernas en mano ahora también se llaman Tres/Todas piernas propias, para que se entienda mejor.</li>
