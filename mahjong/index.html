@@ -85,13 +85,13 @@ th{
 
 
 </style>
-<h1 align="center">Mahjong con cartas españolas</h1>
+<h1 id="principio" align="center">Mahjong con cartas españolas</h1>
 <table width="100%" height="100"><tr><td>
 <p align="center">
 <img src="tiles/1o.png" width="52" style="transform:translateY(16px) translateX(12px) rotate(-25deg);"><img width="52" src="tiles/1o.png" style="transform: translateX(4px) rotate(-10deg);"><img width="52" src="tiles/1e.png" style="transform:translateX(-4px)translateY(-6px);"><img width="52" src="tiles/1e.png" style="transform:translateX(-8px) rotate(10deg);"><img width="52" src="tiles/1e.png" style="transform:translateY(15px) translateX(-17px) rotate(25deg);"></p>
 </td></tr></table>
 
-<p align="right"><small>Versión 1.14.2, (13:21, 16-12-2026)</small></p>
+<p align="right"><small>Versión 1.14.3, (14:08, 17-12-2026)</small></p>
 
 <hr>
 
@@ -130,6 +130,18 @@ function cambiar_a(n)
 	
 }
 </script>
+<script>
+function mostrar_navegacion()
+{
+	document.getElementById("navegacion_expandir").hidden = true;
+	document.getElementById("navegacion").hidden = false;
+}
+function ocultar_navegacion()
+{
+	document.getElementById("navegacion_expandir").hidden = false;
+	document.getElementById("navegacion").hidden = true;
+}
+</script>
 
 <table align="center" width="100%" style="table-layout: fixed;" class="no-imprimir">
 	<tr>
@@ -137,52 +149,80 @@ function cambiar_a(n)
 	</tr>
 	<tr>
 		<td align="center">
-			<a href="machete.html" id="machete_espanol"><b>Hoja de Referencia</b><br><small>(Machete simplificado)</small></a>
-			<a href="japones/machete.html" id="machete_japones" hidden><b>Hoja de Referencia</b><br><small>(Machete simplificado)</small></a>
+			<span id="machete_espanol">
+				<a href="machete.html"><b>Hoja de Referencia</b><br></a><small><a href="machete.pdf">(&#x1F5CE; Versión PDF)</a></small>
+			</span>
+			<span id="machete_japones" hidden>
+				<a href="japones/machete.html"><b>Hoja de Referencia</b></a><br><small><a href="japones/machete.pdf">(&#x1F5CE; Versión PDF)</a></small>
+			</span>
 		</td>
 		<td align="center"><a href="#lista_de_tantos">Lista de tantos</a></td>
 		<td align="center"><a href="#tabla_de_yapas">Tabla de yapas</a></td>
 		<td align="center"><a href="#tabla_de_puntajes">Tablas de puntajes</a></td>
 	</tr>
+</table>
+
+<table hidden id="navegacion" align="center" width="100%" style="table-layout: fixed;" class="no-imprimir">
 	<tr>
-		<td colspan="2" align="center">	
-			<p><a href="#pie">Cambiar modo de página<br><small>(Ir al pie de página)</small></a></p>
+		<th colspan="4" align="center">Menú de navegación:</th>
+	</tr>
+	
+	<tr>
+		<td align="center">
+			<p><b><a href="#" onclick="window.print()">🖨 Imprimir</a></b></p>
 		</td>
-		<td  align="center">
-			<p><a href="#" onclick="window.print()">🖨 Versión para Imprimir<br><small>(Guardar como PDF)</small></a></p>
+		
+		<td align="center">
+			<p><b><a href="index.pdf">&#x1F5CE; Descargar en PDF</a></p>
+		</td>
+		
+		
+		<td align="center">	
+				<p><a href="diferencias_con_1_4_7.html" class="link_imporante"><b>Resumen de cambios</b><br><small>Desde la versión 1.7.4</small></a></p>
 		</td>
 		<td align="center">	
 			<p id="cambiar_a_japonesas"><a href="#en_japones" onclick="cambiar_a(1);">Cambiar a fichas de Mahjong &rarr;</a>.</p>
-			<p hidden id="cambiar_a_espanolas"><a href="#en_espanol" onclick="cambiar_a(0);">Cambiar a cartas Españolas &rarr;</a>.</p>
-			<p hidden><a href="..">Cambiar a cartas Españolas &rarr;</a>.</p>
+			<p hidden id="cambiar_a_espanolas"><a href="#en_espanol" onclick="cambiar_a(0);">&larr; Cambiar a cartas Españolas</a>.</p>
+			<p hidden><a href="..">&larr; Cambiar a cartas Españolas</a>.</p>
 			<!--
 			<p id="cambiar_a_japonesas"><a href="japones">Cambiar a fichas de Mahjong &rarr;</a>.</p>
 			<p hidden id="cambiar_a_espanolas"><a href="..">Cambiar a cartas Españolas &rarr;</a>.</p>
 			-->
 		</td>
 	</tr>
+	
 	<tr>
-		<th colspan="4" align="center">Enlaces adicionales:</th>
+		<th colspan="2" align="center">Enlaces adicionales:</th>
+		<th colspan="2" align="center">Modo de página</th>
 	</tr>
 	<tr>
-		<!-- <td align="center">	
+		<!-- 
+		<td align="center">	
 			<p><a href="https://patriciocomputacion.com/mahjong/nes/" target="_blank"><b>Jugar&nbsp;en&nbsp;la Family Game</b></a></p>
-		</td>   <!-->
-		
-		<td align="center">	
-				<p><a href="https://riichi.onecomp.one" title="Usa fichas de Mahjong Japonés" target="_blank">Calculadora de Riichi (Mahjong Japonés)</a></p>
 		</td>
-		<td align="center">	
-				<p><a href="diferencias_con_1_4_7.html" class="link_imporante"><b>Resumen de cambios</b><br><small>Desde la versión 1.7.4</small></a></p>
-		</td>
-		<td align="center">	
-				<p><a href="https://patriciocomputacion.com/mahjong/EMA_Riichi_Rules_2008_es.pdf" title="Reglas oficiales usadas en Europa" target="_blank">Reglas oficiales de Mahjong Japonés</a></p>
-		</td>
-		<td align="center">	
-				<p><a href="https://dainachiba.github.io/RiichiBooks/RiichiLibroI.pdf" title="Tips para jugadores avanzados" target="_blank">Riichi - Libro I<br>Libro de Estrategias</a></p>
-		</td>
+		<!-->
+	<td align="center" colspan="2">	
+					<a href="#changelog">Lista de cambios recientes</a><br>
+					<a href="https://riichi.onecomp.one" title="Usa fichas de Mahjong Japonés" target="_blank">Calculadora de Riichi</a><br>
+					<a href="https://dainachiba.github.io/RiichiBooks/RiichiLibroI.pdf" title="Tips para jugadores avanzados" target="_blank">Riichi - Libro I (Libro de Estrategias)</a><br>
+					<a href="https://patriciocomputacion.com/mahjong/EMA_Riichi_Rules_2008_es.pdf" title="Reglas oficiales usadas en Europa" target="_blank">Reglas oficiales de Mahjong Riichi</a>
+	</td>
+		<td colspan="2" align="center">	
+				<a href=".">Versión normal</a><br>
+				<a href="?zoom">Letra grande</a><br>
+				<a href="?wide">Pantalla ancha</a><br>
+				<a href="?zoom&wide">Letra grande y pantalla ancha</a>
+		</td>	
+	</tr>
+	<tr>
+		<th colspan="4" align="center"><a href="#ok" onclick="ocultar_navegacion();">(&#9650; Ocultar)</a></th>
 	</tr>
 </table>
+
+<table id="navegacion_expandir" align="center" width="100%" style="table-layout: fixed;" class="no-imprimir">
+	<tr><th><a href="#ok" onclick="mostrar_navegacion();">(&#9660; Mostrar enlaces adicionales)</a></th></tr>
+</table>
+
 <p hidden><b>Importante:</b> Este documento fue diseñado para ser leído con las imágenes de cartas españolas. Esta versión muestra las fichas de Mahjong originales a modo de comparación, pero sigue utilizando los nombres españolizados de las cartas. Donde dice Caballos debe leerse Dragones, donde dice Reyes debe leerse vientos, Oros es Círculos, Bastos es Bambúes, Espadas es Caracteres, etcétera. Para ver esta misma página con cartas españolas, <a href="..">haga clic aquí</a>.<br></p>
 
 <p hidden id="nota_en_japonesas"><b>Importante:</b> Este documento fue diseñado para ser leído con las imágenes de cartas españolas. Esta versión muestra las fichas de Mahjong originales a modo de comparación, pero sigue utilizando los nombres españolizados de las cartas. Donde dice Caballos debe leerse Dragones, donde dice Reyes debe leerse vientos, Oros es Círculos, Bastos es Bambúes, Espadas es Caracteres, etcétera.<span class="no-imprimir"> Para ver esta misma página con cartas españolas, <a href="#en_espanol" onclick="cambiar_a(0);">haga clic aquí</a>.<br>
@@ -4996,8 +5036,9 @@ function ocultar_cambios()
 
 
 <div class="no-imprimir">
-<p style="font-size:7pt;">Lista de cambios:
+<p id="changelog" style="font-size:7pt;">Lista de cambios:
 <ul style="font-size:7pt;">
+<li>(v1.14.3) Se modificó el menú de navegación para que sea más compacto.</li>
 <li>(v1.14.2) Se cambió la forma en la que se renderiza el texto vertical en las tablas del orden de las rondas, para que renderice bien en navegadores desactualizados.</li>
 <li>Corregido mensaje de navegador desactualizado (Internet Explorer, Trident).</li>
 <li>Agregados caracteres japoneses al anexo de traducción (fichas de man, vientos, y dragones).</li>
@@ -5028,16 +5069,15 @@ function ocultar_cambios()
 <li>Aclaración: Si sale un 1 de espadas en el indicador de bonus en la variante de 3 jugadores, la carta bonificada será el 9 de espadas.</li>
 <li>Aclaración "Kuikae" en la sección de cantos: No está permitido descartar una carta <u>idéntica</u> a la usada para robar un juego. Y tampoco se puede cantar "Escalera" y luego descartar <i>la otra punta de la escalera</i>.</li>
 <li>Agregadas preguntas frecuentes relacionadas con todo esto.</li>
-<li>(v1.11.0) Agrego sección de reglas de la casa, para aclarar que algunas personas pueden cambiar algunas reglas según lo consideren más práctico.</li>
-<li>Agregada sección de "Apuestas iniciales (Oka y Uma)" al anexo. No es necesario para jugar pero explica el sistema de puntos y apuestas.</li>
-<li>Agregadas más imágenes a la sección de Tenbou (Palitos).</li>
-<li>Pequeños ajustes al prefacio y al índice. Agrego imagen de partida de ejemplo en el prefacio, a modo de introducción.</li>
 </ul>
 
 <span id="lista_de_cambios_expandir">Cambios anteriores <a href="#ok" onclick="mostrar_cambios();">(&#9660; Expandir)</a></span>
 <span hidden id="lista_de_cambios">Cambios anteriores <a href="#ok" onclick="ocultar_cambios();">(&#9650; Ocultar)</a><br>
 <ul style="font-size:7pt;">
-<li>(v1.10.16) Cambio de lugar el prefacio y los requisitos para jugar.</li>
+<li>(v1.11.0) Agrego sección de reglas de la casa, para aclarar que algunas personas pueden cambiar algunas reglas según lo consideren más práctico.</li>
+<li>Agregada sección de "Apuestas iniciales (Oka y Uma)" al anexo. No es necesario para jugar pero explica el sistema de puntos y apuestas.</li>
+<li>Agregadas más imágenes a la sección de Tenbou (Palitos).</li>
+<li>Pequeños ajustes al prefacio y al índice. Agrego imagen de partida de ejemplo en el prefacio, a modo de introducción.</li><li>(v1.10.16) Cambio de lugar el prefacio y los requisitos para jugar.</li>
 <li>Faltaba una carta en la mano de ejemplo de Tanyao</li>
 <li>(v1.10.15c) Quito aclaración de envido en trece huérfanos, no sirve de nada cantar envido si la mano ya vale tantos máximos.
 </li>
@@ -5164,8 +5204,8 @@ La verdadera mano Chanta es sencillamente una mano donde todos los juegos contie
 <li>Se han arreglado las tablas para mostrar los valores adecuados.</li>
 <li>Agregadas condiciones de empate.</li></ul></span>
 
-</font></p></div>
-<hr>
+</font></p><hr></div>
+
 <p>Atribuciones:<br><small>Las imágenes de las fichas de mahjong riichi provienen de <a href="https://commons.wikimedia.org/wiki/Category:PNG_Planar_illustrations_of_Mahjong_tiles">Wikimedia Commons</a>, bajo licencia GFDL, procesadas por Nazki_rhetorica basado en el archivo original de Jerry Crimson Mann. Las imágenes de cartas españolas provienen de <a href="https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png">Wikimedia Commons</a>, bajo licencia Creative Commons Genérica de Atribución/Compartir-Igual 3.0, creadas por el usuario Basquetteur, con algunas modificaciones a las cartas de 7, 8 y 9 de oros.
 <br>[1] <a href="https://commons.wikimedia.org/wiki/Category:PNG_Planar_illustrations_of_Mahjong_tiles">https://commons.wikimedia.org/wiki/Category:PNG_Planar_illustrations_of_Mahjong_tiles</a>
 <br>[2] <a href="https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png">https://commons.wikimedia.org/wiki/File:Baraja_espa%C3%B1ola_completa.png</a></small></p>
@@ -5173,23 +5213,11 @@ La verdadera mano Chanta es sencillamente una mano donde todos los juegos contie
 <!-- <br>A Heraclio Fournier por inventar naipes tan coloridos :-) --></small></p>
 <table align="center" id="pie" width="100%" style="table-layout: fixed;" class="no-imprimir">
 	<tr>
-		<th colspan="6" align="center">Modo de página</th>
+		<th  align="center">&nbsp;</th>
 	</tr>
 	<tr>
-		<td align="center">	
-				<p><a href=".">Versión normal</a></p>
-		</td>
-		<td align="center">	
-				<p><a href="?zoom">Letra grande</a></p>
-		</td>
-		<td align="center">	
-				<p><a href="?wide">Pantalla ancha</a></p>
-		</td>
-		<td align="center">	
-				<p><a href="?zoom&wide">Letra grande y<br>pantalla ancha</a></p>
-		</td>
-		<td colspan="2"  align="center">
-			<p><a href="#" onclick="window.print()">🖨 Versión para Imprimir<br><small>(Guardar como PDF)</small></a></p>
+		<td align="center" >	
+				<p><a href="#principio">Volver al principio...</a></p>
 		</td>
 	</tr>
 </table>
